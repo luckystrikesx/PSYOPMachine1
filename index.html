@@ -1239,6 +1239,25 @@
 #hero .promise-box .pb{white-space:normal}
 #lower .g7-card.on .g7-list li:nth-child(5)::before{animation-delay:1.25s}
 #lower .g7-card.on .g7-list li:nth-child(6)::before{animation-delay:1.45s}
+/* Dec 10 v4: hero = headline, line, big Apply button, guarantee under it (desktop only) */
+#hero h1.display .range{white-space:nowrap!important}
+#hero h1.display .range .hl{white-space:nowrap}
+@media(min-width:1000px){
+  #hero .exhibit{grid-row:1 / span 5!important}
+  #hero h1.display{grid-row:1}
+  #hero .sub{grid-row:2}
+  #hero .cta-row{grid-row:3}
+  #hero .promise{grid-column:1;grid-row:4;justify-self:start;margin:clamp(18px,2.4svh,26px) 0 0!important}
+  #hero .cta-row .btn{min-height:72px!important;height:72px!important;padding:0 64px!important;font-size:20px!important;min-width:300px}
+  #hero .cta-row .btn .arw{width:1.2em;height:1.2em}
+}
+@media(max-width:999px){#hero .promise{display:none!important}}
+@media(max-width:720px){
+  #hero h1.display .range .hl{font-size:1em}
+  #hero .exhibit{width:min(72%,280px,calc(24svh * 1.63))!important;margin-top:18px!important}
+  #hero .cta-row{margin-top:18px!important}
+  #hero .cta-row .btn{min-height:60px;font-size:17px!important}
+}
 /* Dec 10: numbers band removed, hero hands straight to client DMs with a yellow rule */
 #lower #dms{border-top:3px solid #171717;box-shadow:inset 0 6px 0 var(--y)}
 </style>
@@ -1270,10 +1289,9 @@
         <svg class="rosette" id="rosette" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" fill="none"></svg>
         <div class="inner">
           <span class="regmarks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <p class="promise"><span class="promise-box"><span class="pt"><span class="pb">Not 100% satisfied in the first 30 days?</span> <span class="pb">You pay $0.</span></span></span></p>
           <h1 class="display">
             <span class="line">How to add</span>
-            <span class="line range"><span class="hl">30+ booked calls/mo</span></span>
+            <span class="line range"><span class="hl">30+ calls/mo</span></span>
             <span class="line line--from">from <span class="chip chip--x" aria-hidden="true"><svg viewBox="-13.5 0 1227 1227" xmlns="http://www.w3.org/2000/svg"><path d="M714.163 519.284 1160.89 0H1055.03L667.137 450.887 357.328 0H0L468.492 681.821 0 1226.37H105.866L515.491 750.218 842.672 1226.37H1200L714.163 519.284ZM569.165 687.828 521.697 619.934 144.011 79.6944H306.615L611.412 515.685 658.88 583.579 1055.08 1150.3H892.476L569.165 687.828Z"/></svg></span><span class="vh">X </span><span class="chip chip--in chip--librand" aria-hidden="true"><svg viewBox="3 3 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286z"/><path d="M5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065z"/><path d="M7.119 20.452H3.555V9h3.564v11.452z"/></svg></span><span class="vh"> and LinkedIn</span>?</span>
           </h1>
           <p class="sub">Founders. We will build your LinkedIn &amp; X personal brand and content system, send signal-based cold DMs to your dream clients at scale, and book you 30+ qualified sales calls a month, <span class="pf">or you pay $0</span>.</p>
@@ -1284,8 +1302,9 @@
           </figure>
 
           <div class="cta-row">
-            <a class="btn btn--primary" data-cta="hero-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="lbl"><span class="dk">Apply to start your first 7 days</span><span class="mb">Apply Here</span></span><svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--primary" data-cta="hero-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="lbl">Apply here</span><svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
+          <p class="promise"><span class="promise-box"><span class="pt"><span class="pb">Not 100% satisfied in the first 30 days?</span> <span class="pb">You pay $0.</span></span></span></p>
         </div>
       </section>
     </main>
