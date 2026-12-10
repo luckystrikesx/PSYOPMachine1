@@ -1287,6 +1287,11 @@
 @media(max-width:599px){
   #lower .close p.cl-ps{white-space:normal;font-size:clamp(19px,5.4vw,23px)!important;line-height:1.25;max-width:none;text-wrap:balance}
 }
+/* Dec 10: desktop hero screenshot tilted, straightens on hover */
+@media(min-width:1000px){
+  #hero .exhibit .ex-frame{rotate:2.5deg!important;transition:rotate .35s cubic-bezier(.2,.7,.2,1),transform .5s cubic-bezier(.2,.7,.2,1)!important}
+  #hero .exhibit:hover .ex-frame{rotate:.5deg!important}
+}
 /* Dec 10: numbers band removed, hero hands straight to client DMs with a yellow rule */
 #lower #dms{border-top:3px solid #171717;box-shadow:inset 0 6px 0 var(--y)}
 </style>
@@ -1319,8 +1324,8 @@
         <div class="inner">
           <span class="regmarks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
           <h1 class="display">
-            <span class="line">How to add</span>
-            <span class="line range"><span class="hl">30+ calls/mo</span></span>
+            <span class="line">How to book</span>
+            <span class="line range"><span class="hl"><span class="dk">30+ sales calls/mo</span><span class="mb">30+ calls/mo</span></span></span>
             <span class="line line--from">from <span class="chip chip--x" aria-hidden="true"><svg viewBox="-13.5 0 1227 1227" xmlns="http://www.w3.org/2000/svg"><path d="M714.163 519.284 1160.89 0H1055.03L667.137 450.887 357.328 0H0L468.492 681.821 0 1226.37H105.866L515.491 750.218 842.672 1226.37H1200L714.163 519.284ZM569.165 687.828 521.697 619.934 144.011 79.6944H306.615L611.412 515.685 658.88 583.579 1055.08 1150.3H892.476L569.165 687.828Z"/></svg></span><span class="vh">X </span><span class="chip chip--in chip--librand" aria-hidden="true"><svg viewBox="3 3 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286z"/><path d="M5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065z"/><path d="M7.119 20.452H3.555V9h3.564v11.452z"/></svg></span><span class="vh"> and LinkedIn</span>?</span>
           </h1>
           <p class="sub">Founders. We will build your LinkedIn &amp; X personal brand and content system, send signal-based cold DMs to your dream clients at scale, and book you 30+ qualified sales calls a month, <span class="pf">or you pay $0</span>.</p>
