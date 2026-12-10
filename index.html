@@ -32,7 +32,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@800..900&family=IBM+Plex+Mono:wght@500;600;700&family=Schibsted+Grotesk:wght@400..700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@800..900&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@500;600;700&family=Schibsted+Grotesk:wght@400..700&display=swap"
       rel="stylesheet"
     />
     <style>/* ===== SITE / BANK PAPER v3 — orange preview ===== */
@@ -1257,6 +1257,15 @@
   #hero .exhibit{width:min(72%,280px,calc(24svh * 1.63))!important;margin-top:18px!important}
   #hero .cta-row{margin-top:18px!important}
   #hero .cta-row .btn{min-height:60px;font-size:17px!important}
+}
+/* Dec 10 v6: desktop guarantee handwritten under the button, with a scribbled arrow */
+@media(min-width:1000px){
+  #hero .promise{line-height:1.2;margin:clamp(14px,2svh,20px) 0 0 34px!important}
+  #hero .promise-box{position:relative;display:inline-block!important;padding:0 0 0 58px!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;rotate:-2deg!important;font-family:'Caveat',cursive!important;font-size:27px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;color:#2B2A27!important}
+  #hero .promise-box::before{content:"";position:absolute;left:0;top:-22px;width:52px!important;height:42px;margin:0!important;border:0!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 48' fill='none' stroke='%23171717' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M52 42c-14 1-30-6-38-24'/%3E%3Cpath d='M6 22l8-6 5 9'/%3E%3C/svg%3E") center/contain no-repeat!important}
+  #hero .promise-box .pt{padding:0!important}
+  #hero .promise-box .pb,#hero .promise-box .pt{color:#2B2A27!important;font-weight:600}
+  #hero .promise-box .pb + .pb{color:#171717!important;font-weight:700;background:linear-gradient(to bottom,transparent 62%,rgba(255,122,26,.55) 62% 92%,transparent 92%);padding:0 .1em}
 }
 /* Dec 10: numbers band removed, hero hands straight to client DMs with a yellow rule */
 #lower #dms{border-top:3px solid #171717;box-shadow:inset 0 6px 0 var(--y)}
