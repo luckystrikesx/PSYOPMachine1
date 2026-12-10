@@ -866,4 +866,1150 @@
       #lower .dm::before{display:none!important}
       #lower .grid4 .card::after{display:none!important;content:none!important}
       #lower .step-row::before,#lower .step-row::after{display:none!important;content:none!important}
-      @media(min-width:1000
+      @media(min-width:1000px){#lower .tq-grid > .tq-card:last-child:nth-child(3n+1){grid-column:1 / -1}}
+      @media(min-width:721px) and (max-width:999px){#lower .tq-grid > .tq-card:last-child:nth-child(odd){grid-column:1 / -1}}
+          #lower #playbook .step-ic{border:1px solid #F5C9A3!important;box-shadow:none!important}
+          @media(max-width:999px){#hero .ex-frame img{border:1px solid #E4E4E4!important;box-shadow:0 2px 4px rgba(23,23,23,.06),0 22px 44px -18px rgba(23,23,23,.35)!important}}
+      #hero .promise-box > *:first-child{border-right:0!important}
+    
+      /* ===== What you get: one compact table (Nov 23) ===== */
+      #lower .wg{margin-top:clamp(28px,4vw,40px);max-width:860px;background:#fff;border:1px solid #E4E4E4;border-radius:var(--r,10px);box-shadow:var(--soft);overflow:hidden}
+      #lower .wg-t{width:100%;border-collapse:collapse;table-layout:fixed}
+      #lower .wg-t th,#lower .wg-t td{padding:15px clamp(14px,2.2vw,24px);text-align:left;border-bottom:1px solid #E4E4E4;font-size:1rem;line-height:1.35;vertical-align:middle}
+      #lower .wg-t thead th{font-family:"Archivo",sans-serif;font-weight:800;font-size:1.02rem;color:#171717;background:#F6F3EC}
+      #lower .wg-t thead th:first-child{width:44%}
+      #lower .wg-t thead th .wy-ic{display:inline-flex;vertical-align:middle;margin-right:9px;width:22px;height:22px}
+      #lower .wg-t thead th .wy-ic svg{width:100%;height:100%}
+      #lower .wg-t tbody th{font-weight:600;color:#171717}
+      #lower .wg-t tbody td{color:var(--ink2)}
+      #lower .wg-ck{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:6px;background:#FCE3CF;color:#B4520F;font-weight:800;font-size:13px}
+      #lower .wg-all{padding:18px clamp(14px,2.2vw,24px) 20px;background:#F6F3EC}
+      #lower .wg-all-h{margin:0 0 10px;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+      #lower .wg-all ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 24px}
+      #lower .wg-all li{position:relative;padding-left:22px;font-size:.98rem;color:var(--ink2);line-height:1.4}
+      #lower .wg-all li::before{content:"\2713";position:absolute;left:0;top:0;color:#FF7A1A;font-weight:800}
+      @media(max-width:600px){
+        #lower .wg-t th,#lower .wg-t td{padding:12px 10px;font-size:.9rem}
+        #lower .wg-t thead th:first-child{width:40%}
+        #lower .wg-t thead th .wy-ic{margin-right:6px;width:18px;height:18px}
+        #lower .wg-all ul{grid-template-columns:1fr}
+      }
+      /* short phones: keep the button on the first screen */
+      @media(max-width:720px) and (max-height:640px){#hero .exhibit{width:min(70%,calc(22svh * 1.63))!important;margin-top:16px!important}#hero .sub{font-size:14.5px!important}#hero .cta-row{margin-top:16px!important}}
+          #lower .wg-t thead th{white-space:nowrap}
+      @media(max-width:600px){#lower .wg-t thead th{font-size:.92rem}}
+    
+      /* ===== What you get v2: grouped rows ===== */
+      #lower .wg{max-width:940px}
+      #lower .wg-t thead th:first-child{width:52%}
+      #lower .wg-t tbody th{padding-top:13px;padding-bottom:13px}
+      #lower .wg-l{display:block;font-weight:600;color:#171717;font-size:1rem;line-height:1.3}
+      #lower .wg-d{display:block;margin-top:3px;font-weight:400;color:var(--mute);font-size:.86rem;line-height:1.4}
+      #lower .wg-t tr.wg-g th{padding:10px clamp(14px,2.2vw,24px);background:#F6F3EC;font-family:"IBM Plex Mono",monospace;font-weight:700;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+      #lower .wg-opt{display:inline-block;padding:3px 8px;border-radius:6px;background:#F1EDE5;color:var(--ink2);font-size:.78rem;font-weight:600}
+      #lower .wg-t tbody tr:last-child th,#lower .wg-t tbody tr:last-child td{border-bottom:0}
+      @media(max-width:600px){
+        #lower .wg-t thead th:first-child{width:50%}
+        #lower .wg-l{font-size:.92rem}
+        #lower .wg-d{font-size:.78rem}
+        #lower .wg-t td{font-size:.84rem}
+        #lower .wg-opt{font-size:.7rem;padding:2px 6px}
+      }
+          @media(max-width:600px){#lower .wg-t thead th span:not(.wy-ic){display:none}#lower .wg-t thead th .wy-ic{margin:0;width:22px;height:22px}}
+          #lower .wg-note{max-width:940px;margin:16px 0 0;color:var(--mute);font-size:.95rem;line-height:1.5}
+    
+
+      /* ================= CARTOON BOLD PASS (Nov 23) ================= */
+      :root{--k:#171717;--o:#FF7A1A;--o2:#FFB36B;--b:#C2560E;--b2:#E4E4E4;--y:#FFD84D;--cream:#FFF6E8;--peach:#FFE3CC;--sky:#ECEFF4;--bw:3px;--sh:6px 6px 0 #171717;--sh-sm:4px 4px 0 #171717;--rr:16px}
+      html,body{background:var(--cream)}
+      body::before{display:none}
+      /* ---- hero ---- */
+      #hero{background:
+          radial-gradient(circle at 86% 30%,#FFD9B8 0 18%,transparent 18.2%),
+          radial-gradient(circle at 8% 92%,#F4F4F4 0 14%,transparent 14.2%),
+          var(--cream)!important}
+      #hero .rosette,#hero .regmarks{display:none!important}
+      #hero h1.display{color:#171717!important;letter-spacing:-.045em}
+      #hero h1.display .range .hl{display:inline-block;background:var(--o)!important;color:#171717;border:var(--bw) solid var(--k);border-radius:14px;box-shadow:var(--sh);padding:.02em .14em .06em!important;margin:.06em 0 .1em -.04em!important;rotate:-1.5deg;animation:none!important}
+      #hero h1.display .chip{border:var(--bw) solid var(--k);border-radius:12px;box-shadow:var(--sh-sm)}
+      #hero .promise-box{background:var(--y)!important;border:var(--bw) solid var(--k)!important;border-radius:999px!important;box-shadow:var(--sh-sm)!important;font-weight:700!important;rotate:-1deg;overflow:hidden}
+      #hero .sub{color:#3A3A3A!important}
+      #hero .sub .pf{background:var(--sky);border:2px solid var(--k);border-radius:8px;padding:0 .25em;font-weight:800}
+      #hero .ex-frame{background:#fff!important;border:var(--bw) solid var(--k)!important;border-radius:var(--rr)!important;padding:8px!important;box-shadow:10px 10px 0 var(--k)!important;rotate:2deg}
+      #hero .ex-frame img{border:2px solid var(--k)!important;border-radius:10px!important;box-shadow:none!important}
+      @media(max-width:999px){#hero .ex-frame{rotate:0deg;padding:6px!important;box-shadow:var(--sh)!important}#hero .ex-frame img{border-width:2px!important}}
+      /* buttons */
+      #hero .cta-row .btn,#topbar .btn,#mobilebar .btn,#lower .btn,#lower .btn.btn--g7{background:var(--o)!important;color:#171717!important;border:var(--bw) solid var(--k)!important;border-radius:14px!important;box-shadow:var(--sh)!important;font-weight:800!important;transition:transform .12s ease,box-shadow .12s ease}
+      #hero .cta-row .btn:hover,#lower .btn:hover,#topbar .btn:hover,#mobilebar .btn:hover{transform:translate(-2px,-2px)!important;box-shadow:8px 8px 0 var(--k)!important}
+      #hero .cta-row .btn:active,#lower .btn:active{transform:translate(4px,4px)!important;box-shadow:2px 2px 0 var(--k)!important}
+      #topbar .btn,#mobilebar .btn{box-shadow:var(--sh-sm)!important}
+      #topbar{background:var(--cream)!important;border-bottom:var(--bw) solid var(--k)!important}
+      #topbar .bar-brand{font-weight:900;color:#171717}
+      #mobilebar{background:var(--cream)!important;border-top:var(--bw) solid var(--k)!important}
+      #progress{background:var(--o)!important;height:4px!important}
+      /* ---- numbers band: orange block ---- */
+      #lower .pband{background:var(--o)!important;border-top:var(--bw) solid var(--k)!important;border-bottom:var(--bw) solid var(--k)!important}
+      #lower .pband .proof-row > div{border-color:var(--k)!important;border-left-width:var(--bw)!important}
+      #lower .pband .proof-row > div:first-child{border-left:0!important}
+      #lower .pband dd{color:#171717!important}
+      #lower .pband dt{color:#171717!important;opacity:.8}
+      #lower .pband .proof-arw{color:#fff!important}
+      @media(max-width:720px){#lower .pband .proof-row > div:nth-child(n+3){border-top:var(--bw) solid var(--k)!important}#lower .pband .proof-row > div:nth-child(odd){border-left:0!important}}
+      /* ---- section colour blocks ---- */
+      #lower .sec{border-bottom:var(--bw) solid var(--k)!important}
+      #lower #dms{background:var(--sky)!important}
+      #lower #what{background:var(--cream)!important}
+      #lower #pain{background:var(--peach)!important}
+      #lower #playbook{background:var(--b)!important}
+      #lower #testimonial{background:var(--cream)!important}
+      #lower #faq{background:var(--y)!important}
+      #lower .g7,#lower .close{background:var(--k)!important}
+      #lower #playbook .h2,#lower #playbook .lede,#lower #playbook .lede *{color:#fff!important}
+      #lower #playbook .h2 em{color:var(--y)!important}
+      /* labels: sticker pills */
+      #lower .label{display:inline-flex!important;align-items:center;gap:6px;background:#fff!important;border:2px solid var(--k)!important;border-radius:999px!important;padding:5px 12px!important;box-shadow:3px 3px 0 var(--k)!important;color:#171717!important;font-size:.7rem!important;rotate:-2deg;margin-bottom:18px!important}
+      #lower .label b{color:var(--o)!important}
+      #lower .h2{letter-spacing:-.04em}
+      #lower .h2 em{color:var(--b)!important;-webkit-text-fill-color:currentColor}
+      #lower #faq .h2 em{color:#171717!important;text-decoration:underline;text-decoration-color:var(--o);text-decoration-thickness:.12em;text-underline-offset:.08em}
+      #lower .g7 .h2 em,#lower .close .h2 em{color:var(--o)!important}
+      /* cards: thick outline + hard shadow */
+      #lower .card,#lower .step-row,#lower .tq-card,#lower .faq-i,#lower .dm,#lower .wg,#lower .g7-card{background:#fff!important;border:var(--bw) solid var(--k)!important;border-radius:var(--rr)!important;box-shadow:var(--sh)!important}
+      #lower .card:hover,#lower .step-row:hover,#lower .tq-card:hover,#lower .dm:hover{transform:translate(-3px,-3px) rotate(-.6deg)!important;box-shadow:9px 9px 0 var(--k)!important}
+      #lower .card{border-top-width:var(--bw)!important}
+      #lower .grid4 .card:nth-child(1){background:#fff!important}
+      #lower .card .icon-svg{width:52px;height:52px;padding:8px;background:var(--y);border:2px solid var(--k);border-radius:12px;box-shadow:3px 3px 0 var(--k)}
+      #lower .card .icon-svg .accent{fill:var(--o)!important}
+      #lower .card h3{color:#171717!important;font-weight:900!important}
+      #lower #playbook .step-row{border-top-width:var(--bw)!important}
+      #lower #playbook .step-ic{background:var(--o)!important;border:2px solid var(--k)!important;border-radius:12px!important;box-shadow:3px 3px 0 var(--k)!important}
+      #lower #playbook .step-row:nth-child(2) .step-ic{background:var(--y)!important}
+      #lower #playbook .step-row:nth-child(3) .step-ic{background:var(--b2)!important}
+      #lower #playbook .step-row:nth-child(4) .step-ic{background:var(--peach)!important}
+      #lower .dm{padding:8px!important}
+      #lower .dm-shot img,#lower .dm img{border:2px solid var(--k);border-radius:10px}
+      #lower .dm-col:nth-child(odd) .dm:nth-child(even){rotate:-1deg}
+      #lower .dm-col:nth-child(even) .dm:nth-child(odd){rotate:1deg}
+      /* what-you-get table */
+      #lower .wg{overflow:hidden}
+      #lower .wg-t thead th{background:var(--k)!important;color:#fff!important;border-bottom:var(--bw) solid var(--k)!important}
+      
+      #lower .wg-t tr.wg-g th{background:var(--y)!important;color:#171717!important;border-top:2px solid var(--k)!important;border-bottom:2px solid var(--k)!important}
+      #lower .wg-t th,#lower .wg-t td{border-bottom:1.5px solid #E4E4E4!important}
+      #lower .wg-ck{background:var(--o)!important;color:#171717!important;border:2px solid var(--k);border-radius:8px!important;width:26px!important;height:26px!important;box-shadow:2px 2px 0 var(--k)}
+      #lower .wg-opt{background:var(--sky)!important;border:2px solid var(--k);color:#171717!important}
+      #lower .wg-t tbody td{color:#171717!important;font-weight:800}
+      /* guarantee */
+      #lower .g7-card{border-color:#fff!important;box-shadow:10px 10px 0 var(--o)!important}
+      #lower .g7-card .g7-list li::before{border:2px solid var(--k)!important;border-radius:6px!important}
+      #lower .g7-card-h{background:var(--y);border-bottom:var(--bw) solid var(--k)!important}
+      #lower .g7-card-f{background:var(--peach);border-top:var(--bw) dashed var(--k)!important}
+      #lower .g7 .btn,#lower .close .btn{box-shadow:6px 6px 0 #fff!important;border-color:#fff!important}
+      /* testimonials */
+      #lower .tq{background:var(--b);border:var(--bw) solid var(--k);border-radius:20px;box-shadow:10px 10px 0 var(--k);padding:clamp(26px,4.5vw,54px) clamp(22px,4.5vw,58px);max-width:none!important;rotate:-.6deg}
+      #lower .tq blockquote p{color:#fff!important}
+      #lower .tq .tq-hl{background:var(--y)!important;background-image:none!important;color:#171717!important;border:2px solid var(--k);border-radius:8px;padding:0 .15em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
+      #lower .tq figcaption,#lower .tq .tq-who b{color:#fff!important}
+      #lower .tq .tq-role{color:var(--b2)!important}
+      #lower .tq .tq-av{background:var(--o)!important;color:#171717!important;border:2px solid var(--k)!important}
+      #lower .tq-mk{color:var(--o)!important;font-size:3.2rem!important;line-height:.8}
+      #lower .tq-card .tq-hl{background:var(--peach)!important;background-image:none!important}
+      #lower .tq-av-sm{background:var(--y)!important;color:#171717!important;border:2px solid var(--k)!important}
+      #lower .tq-grid > .tq-card:nth-child(3n+2){rotate:.8deg}
+      #lower .tq-grid > .tq-card:nth-child(3n){rotate:-.6deg}
+      /* faq */
+      #lower .faq-i[open]{background:#fff!important;border-left-width:var(--bw)!important}
+      #lower .faq-i summary::after{color:#171717!important;background:var(--o);border:2px solid var(--k);border-radius:8px;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:1.1rem!important}
+      /* close */
+      #lower .close h2.cl-h{color:#fff}
+      #lower .close h2.cl-h .cl-l + .cl-l{color:var(--o)}
+      #lower .cl-foot{border-top:2px solid rgba(255,255,255,.25)!important}
+      @media(prefers-reduced-motion:reduce){#lower .card:hover,#lower .tq-card:hover,#lower .dm:hover{transform:none!important}}
+    
+      #hero .promise-box,#hero .promise-box .pt,#hero .promise-box .pb{color:#171717!important}
+      #hero .promise-box .pt{background:transparent!important}
+      #lower .faq-i[open] summary::after{rotate:0deg!important;content:"\2212"!important}
+      @media(max-width:720px) and (max-height:640px){#hero .exhibit{width:min(62%,calc(18svh * 1.63))!important;margin-top:14px!important}#hero .promise{margin-bottom:10px!important}#hero h1.display .range .hl{margin:.03em 0 .05em -.04em!important}}
+          /* ================= SPY EDIT (Nov 23): sharper, straighter, calmer backgrounds ================= */
+      :root{--rr:6px;--sh:5px 5px 0 #171717;--sh-sm:3px 3px 0 #171717;--paper2:#FBF8F2}
+      /* straighten everything */
+      #hero .promise-box,#hero .ex-frame,#lower .label,#lower .tq,#lower .tq-grid > .tq-card,#lower .dm-col .dm,#lower .g7-card{rotate:0deg!important}
+      #lower .card:hover,#lower .step-row:hover,#lower .tq-card:hover,#lower .dm:hover{transform:translate(-2px,-2px)!important;box-shadow:7px 7px 0 var(--k)!important}
+      /* the only tilt left: the money sticker */
+      #hero h1.display .range .hl{border-radius:4px!important;rotate:-1deg}
+      /* sharper corners everywhere */
+      #hero .cta-row .btn,#topbar .btn,#mobilebar .btn,#lower .btn,#lower .btn.btn--g7{border-radius:6px!important}
+      #hero h1.display .chip{border-radius:6px!important}
+      #lower .card,#lower .step-row,#lower .tq-card,#lower .faq-i,#lower .dm,#lower .wg,#lower .g7-card{border-radius:var(--rr)!important}
+      #hero .ex-frame{border-radius:var(--rr)!important}
+      #hero .ex-frame img,#lower .dm-shot img,#lower .dm img{border-radius:3px!important}
+      #lower .card .icon-svg,#lower #playbook .step-ic,#lower .wg-ck,#lower .faq-i summary::after{border-radius:4px!important}
+      #lower .tq-av,#lower .tq-av-sm{border-radius:4px!important}
+      /* backgrounds: two calm tones + navy */
+      #hero{background:
+          linear-gradient(rgba(23,23,23,.045) 1px,transparent 1px) 0 0/48px 48px,
+          linear-gradient(90deg,rgba(23,23,23,.045) 1px,transparent 1px) 0 0/48px 48px,
+          var(--paper2)!important}
+      #lower #dms,#lower #pain,#lower #faq{background:#F3EEE5!important}
+      #lower #what,#lower #playbook,#lower #testimonial{background:var(--paper2)!important}
+      #lower #playbook .h2,#lower #playbook .lede,#lower #playbook .lede *{color:#171717!important}
+      #lower #playbook .h2 em{color:var(--b)!important}
+      #lower #faq .h2 em{color:var(--b)!important;text-decoration:none}
+      #lower .pband{background:var(--k)!important}
+      #lower .pband .proof-row > div{border-color:rgba(255,255,255,.18)!important}
+      #lower .pband dd{color:#fff!important}
+      #lower .pband dt{color:#B8B2A6!important;opacity:1}
+      #lower .pband .proof-row > div:first-child dd,#lower .pband .proof-row > div:last-child dd{color:var(--o)!important}
+      #lower .pband .proof-arw{color:var(--o)!important}
+      /* dossier tabs instead of sticker pills */
+      #lower .label{background:var(--k)!important;color:#fff!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:6px 12px 6px 10px!important;font-size:.68rem!important;letter-spacing:.16em!important;border-left:4px solid var(--o)!important}
+      #lower .label b{color:var(--o)!important}
+      #lower .g7 .label,#lower .close .label{background:#fff!important;color:#171717!important}
+      /* promise badge: sharp tag */
+      #hero .promise-box{border-radius:4px!important;background:#fff!important;font-weight:600!important}
+      #hero .sub .pf{border-radius:3px;background:transparent;border:0;border-bottom:3px solid var(--o);padding:0}
+      /* hero screenshot: crosshair corners, no tilt */
+      #hero .ex-frame{box-shadow:8px 8px 0 var(--k)!important}
+      #hero .regmarks{display:block!important;opacity:.9}
+      /* calmer accents: yellow only as a small highlight */
+      #lower .wg-t tr.wg-g th{background:#F3EEE5!important;color:#171717!important;border-top:2px solid var(--k)!important;border-bottom:2px solid var(--k)!important}
+      #lower .card .icon-svg{background:var(--o)!important}
+      #lower .card .icon-svg .accent{fill:#fff!important}
+      #lower #playbook .step-ic,#lower #playbook .step-row:nth-child(n) .step-ic{background:var(--o)!important}
+      #lower .tq{background:var(--k)!important}
+      #lower .tq .tq-hl{background:var(--o)!important;color:#171717!important;border-radius:3px}
+      #lower .tq-av-sm{background:var(--o)!important}
+      #lower .g7-card-h{background:#F3EEE5!important}
+      #lower .g7-card-f{background:#fff!important}
+      #lower .faq-i summary::after{background:var(--o)!important}
+      #lower .faq-i[open]{border-left-width:var(--bw)!important}
+        
+      /* ================= BLACK OPS (Nov 23) ================= */
+      :root{--k:#171717;--sh:5px 5px 0 #171717;--sh-sm:3px 3px 0 #171717;--y:#FFD23F}
+      #lower{--ink:#171717;--ink2:#3A3A3A;--mute:#6B6B6B;--blue:#C2560E}
+      #hero h1.display,#lower .h2{color:#171717!important}
+      #lower .h2 em,#lower #playbook .h2 em,#lower #faq .h2 em{color:#C2560E!important}
+      #hero .sub{color:#3A3A3A!important}
+      /* yellow accents */
+      #lower .wg-t tr.wg-g th{background:var(--y)!important}
+      #lower .wg-opt{background:var(--y)!important}
+      #lower .g7-card-h{background:var(--y)!important}
+      #lower .tq .tq-hl{background:var(--y)!important;color:#171717!important}
+      #lower .label{border-left-color:var(--y)!important}
+      #lower .label b{color:var(--y)!important}
+      #lower .g7 .label b,#lower .close .label b{color:var(--o)!important}
+      #lower .pband .proof-row > div:nth-child(2) dd,#lower .pband .proof-row > div:nth-child(3) dd span[data-count]{color:var(--y)!important}
+      #hero .promise-box{background:var(--y)!important}
+    
+      /* ================= BACKGROUNDS v2 (Nov 23): bright paper + yellow ================= */
+      :root{--white2:#FFFDF7;--sun:#FFF1CF}
+      html,body,#topbar,#mobilebar{background:var(--white2)!important}
+      #hero{background:
+          linear-gradient(rgba(23,23,23,.05) 1px,transparent 1px) 0 0/48px 48px,
+          linear-gradient(90deg,rgba(23,23,23,.05) 1px,transparent 1px) 0 0/48px 48px,
+          var(--white2)!important}
+      #lower #what,#lower #playbook{background:var(--white2)!important}
+      #lower #dms,#lower #pain,#lower #testimonial{background:var(--sun)!important}
+      #lower #faq{background:var(--y)!important}
+      #lower #faq .h2 em{color:#171717!important;text-decoration:underline;text-decoration-color:var(--o);text-decoration-thickness:.12em;text-underline-offset:.1em}
+      #lower #faq .lede{color:#3A3A3A!important}
+      #lower #faq .label{border-left-color:var(--o)!important}
+      #lower #faq .label b{color:var(--o)!important}
+      #lower .wg-t tr.wg-g th{background:var(--sun)!important}
+    
+      /* ================= BACKGROUNDS v3 (Nov 23): clean white + neutral grey ================= */
+      :root{--white2:#FFFFFF;--sun:#F4F4F4}
+      html,body,#topbar,#mobilebar{background:#FFFFFF!important}
+      #hero{background:
+          linear-gradient(rgba(23,23,23,.045) 1px,transparent 1px) 0 0/48px 48px,
+          linear-gradient(90deg,rgba(23,23,23,.045) 1px,transparent 1px) 0 0/48px 48px,
+          #FFFFFF!important}
+      #lower #what,#lower #playbook{background:#FFFFFF!important}
+      #lower #dms,#lower #pain,#lower #testimonial{background:#F4F4F4!important}
+      #lower .wg-t tr.wg-g th{background:#F4F4F4!important}
+      #lower .g7-card-f{background:#FFFFFF!important}
+      #lower .tq-card .tq-hl{background:#FFE4CC!important}
+      #lower #hero .promise-box,#hero .promise-box{background:var(--y)!important}
+    
+      /* ================= NO BLACK BLOCKS (Nov 23): orange + yellow energy sections ================= */
+      /* numbers band: yellow */
+      #lower .pband{background:var(--y)!important;border-top:3px solid #171717!important;border-bottom:3px solid #171717!important}
+      #lower .pband .proof-row > div{border-color:#171717!important}
+      #lower .pband dd,#lower .pband .proof-row > div:nth-child(n) dd,#lower .pband .proof-row > div:nth-child(n) dd span[data-count]{color:#171717!important}
+      #lower .pband dt{color:#171717!important;opacity:.75}
+      #lower .pband .proof-arw{color:var(--o)!important}
+      /* guarantee + close: orange */
+      #lower .g7,#lower .close{background:var(--o)!important;color:#171717!important;border-top:3px solid #171717!important;border-bottom:3px solid #171717!important}
+      #lower .g7 .g7-h,#lower .g7 .g7-p,#lower .close .cl-h,#lower .close .cl-h .cl-l,#lower .close p,#lower .close .cl-foot,#lower .close .cl-foot *{color:#171717!important}
+      #lower .g7 .g7-h .g7-o,#lower .close h2.cl-h .cl-l + .cl-l{color:#fff!important;text-shadow:3px 3px 0 #171717}
+      #lower .g7 .label,#lower .close .label{background:#171717!important;color:#fff!important}
+      #lower .g7 .label b,#lower .close .label b{color:var(--y)!important}
+      #lower .g7-card{border-color:#171717!important;box-shadow:8px 8px 0 #171717!important}
+      #lower .g7 .btn,#lower .close .btn,#lower .g7 .btn.btn--g7,#lower .close .btn.btn--g7{background:var(--y)!important;color:#171717!important;border-color:#171717!important;box-shadow:5px 5px 0 #171717!important}
+      #lower .cl-foot{border-top:2px solid rgba(23,23,23,.35)!important}
+      #lower .seal{filter:drop-shadow(6px 6px 0 #171717)}
+      /* big quote card: orange */
+      #lower .tq{background:var(--o)!important}
+      #lower .tq blockquote p,#lower .tq figcaption,#lower .tq .tq-who b{color:#171717!important}
+      #lower .tq .tq-role{color:#3A3A3A!important}
+      #lower .tq .tq-hl{background:#fff!important;color:#171717!important}
+      #lower .tq .tq-av{background:var(--y)!important}
+      /* week-one card ticks stay orange on white */
+    
+      /* ================= DEEP TEAL (Nov 23) ================= */
+      :root{--teal:#171717;--teal2:#171717}
+      #lower .g7,#lower .close{background:var(--teal)!important;color:#fff!important}
+      #lower .g7 .g7-h,#lower .close .cl-h,#lower .close .cl-h .cl-l{color:#fff!important}
+      #lower .g7 .g7-p,#lower .close p,#lower .close .cl-foot,#lower .close .cl-foot *{color:#D4D4D4!important}
+      #lower .g7 .g7-h .g7-o,#lower .close h2.cl-h .cl-l + .cl-l{color:var(--o)!important;text-shadow:none}
+      #lower .g7 .label,#lower .close .label{background:#fff!important;color:#171717!important}
+      #lower .g7 .label b,#lower .close .label b{color:var(--o)!important}
+      #lower .g7-card{border-color:var(--teal2)!important;box-shadow:8px 8px 0 var(--o)!important}
+      #lower .g7 .btn,#lower .close .btn,#lower .g7 .btn.btn--g7,#lower .close .btn.btn--g7{background:var(--o)!important;color:#171717!important;border-color:var(--teal2)!important;box-shadow:5px 5px 0 var(--y)!important}
+      #lower .cl-foot{border-top:2px solid rgba(255,255,255,.18)!important}
+      #lower .seal{filter:drop-shadow(6px 6px 0 var(--o))}
+      #lower .tq{background:var(--teal)!important}
+      #lower .tq blockquote p,#lower .tq figcaption,#lower .tq .tq-who b{color:#fff!important}
+      #lower .tq .tq-role{color:#D4D4D4!important}
+      #lower .tq .tq-hl{background:var(--y)!important;color:#171717!important}
+      #lower .tq .tq-av{background:var(--o)!important}
+          body,#hero,#lower{color:#171717}
+    
+      /* ================= CLEANUP (Nov 24): black lines, original logos, one tag style ================= */
+      /* green only for the three dark blocks */
+      :root{--teal:#171717}
+      #lower .g7,#lower .close{background:#171717!important}
+      #lower .tq{background:#171717!important}
+      /* original platform logos */
+      #hero .chip--x,#lower .wy-ic--x{background:#000!important}
+      #hero .chip--in,#hero .chip--librand,#lower .wy-ic--in{background:#0A66C2!important}
+      #lower .wg-t thead th .wy-ic--x{filter:none!important;border-color:#fff!important}
+      /* one tag style everywhere: black tab, white text, orange number */
+      #lower .label{background:#171717!important;color:#fff!important;border:0!important;border-left:0!important;box-shadow:none!important;border-radius:3px!important}
+      #lower .label b,#lower .g7 .label b,#lower .close .label b,#lower #faq .label b{color:var(--o)!important}
+      #lower .g7 .label,#lower .close .label{background:#fff!important;color:#171717!important}
+      /* small tags: fewer colours */
+      #lower .wg-opt{background:#F4F4F4!important;color:#171717!important;border:1.5px solid #171717!important}
+      #lower .g7-card-h b{color:#171717!important}
+      #lower .wg-t thead th{background:#171717!important}
+    
+      /* ================= BLACK BLOCKS + PHONE TABLE SWITCH (Nov 24) ================= */
+      #lower .g7,#lower .close,#lower .tq{background:#171717!important}
+      #lower .g7 .g7-p,#lower .close p{color:#CFCFCF!important}
+      #lower .g7 .g7-h .g7-o,#lower .close h2.cl-h .cl-l + .cl-l{color:var(--o)!important}
+      #lower .tq{box-shadow:10px 10px 0 var(--o)!important;border-color:#171717!important}
+      #lower .tq .tq-role{color:#BDBDBD!important}
+      #lower .g7-card{box-shadow:8px 8px 0 var(--o)!important}
+      #lower .g7 .btn,#lower .close .btn,#lower .g7 .btn.btn--g7,#lower .close .btn.btn--g7{border-color:#fff!important;box-shadow:5px 5px 0 var(--y)!important}
+      #lower .seal{filter:drop-shadow(6px 6px 0 var(--o))}
+      #lower .cl-foot{border-top:1px solid rgba(255,255,255,.18)!important}
+      #lower .wg-tog{display:none}
+      @media(max-width:600px){
+        #lower .wg-tog{display:flex;gap:0;padding:12px;background:#F4F4F4;border-bottom:3px solid #171717}
+        #lower .wg-tog button{flex:1;font:inherit;font-weight:800;font-size:.95rem;padding:10px 8px;background:#fff;color:#171717;border:2px solid #171717;cursor:pointer}
+        #lower .wg-tog button + button{border-left:0}
+        #lower .wg-tog button:first-child{border-radius:6px 0 0 6px}
+        #lower .wg-tog button:last-child{border-radius:0 6px 6px 0}
+        #lower .wg-tog button[aria-pressed="true"]{background:var(--o)}
+        #lower .wg-t thead{display:none}
+        #lower .wg[data-show="li"] .wg-t td:nth-child(3),#lower .wg[data-show="x"] .wg-t td:nth-child(2){display:none}
+        #lower .wg-t{table-layout:auto!important}
+        #lower .wg-t th[scope="row"]{width:auto!important}
+        #lower .wg-t td{width:92px;text-align:center}
+      }
+          #lower .seal{filter:none!important;box-shadow:none}
+      #lower .cl-seal .seal{filter:drop-shadow(8px 8px 0 #FF7A1A)!important}
+    
+/* pain points: 3 cards */
+#pain .grid4.g3{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:860px){#pain .grid4.g3{grid-template-columns:1fr!important}}
+
+/* footer page links */
+#lower .cl-links,.cl-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;font:600 .72rem/1.4 "IBM Plex Mono",monospace;letter-spacing:.06em;text-transform:uppercase}
+.cl-links a{color:#bdbdbd!important;text-decoration:none}.cl-links a:hover{color:#FF7A1A!important}
+
+/* Dec 10 v3: orange line same size as the rest of the headline, wraps cleanly, one sticker per line */
+#hero h1.display .range{white-space:normal!important;display:block;margin:.06em 0 .1em}
+#hero h1.display .range .hl{display:inline;font-size:1em;line-height:1.18;padding:0 .12em!important;margin:0!important;border-width:2px!important;border-radius:4px!important;box-shadow:4px 4px 0 #171717!important;rotate:0deg!important;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+#hero h1.display .line--from{white-space:nowrap;color:#171717}
+@media(max-width:720px){#hero h1.display .range .hl{box-shadow:3px 3px 0 #171717!important}}
+/* Dec 10 v2: P.S. handwritten, one line, same marker vibe as the guarantee */
+#lower .close p.cl-ps{margin:clamp(26px,3vw,36px) 0 0;max-width:none;padding:0;border:0;white-space:nowrap;font-family:'Caveat',cursive;font-weight:600;font-size:clamp(17px,4.3vw,30px);line-height:1.2;letter-spacing:0;color:#E9E6DF!important;rotate:-1.5deg;transform-origin:left center}
+#lower .close p.cl-ps b{font-weight:700;color:var(--o);margin-right:.2em;font-size:1.12em}
+#lower .close p.cl-ps .ps-hl{white-space:nowrap;color:#fff;font-weight:700;background:linear-gradient(to bottom,transparent 60%,rgba(255,122,26,.7) 60% 90%,transparent 90%);padding:0 .08em}
+@media(min-width:861px){#lower .close p.cl-ps{font-size:clamp(24px,2vw,30px)}}
+#hero .promise-box .pb{white-space:normal}
+#lower .g7-card.on .g7-list li:nth-child(5)::before{animation-delay:1.25s}
+#lower .g7-card.on .g7-list li:nth-child(6)::before{animation-delay:1.45s}
+/* Dec 10 v4: hero = headline, line, big Apply button, guarantee under it (desktop only) */
+#hero h1.display .range{white-space:nowrap!important}
+#hero h1.display .range .hl{white-space:nowrap}
+@media(min-width:1000px){
+  #hero .exhibit{grid-row:1 / span 5!important}
+  #hero h1.display{grid-row:1}
+  #hero .sub{grid-row:2}
+  #hero .cta-row{grid-row:3}
+  #hero .promise{grid-column:1;grid-row:4;justify-self:start;margin:clamp(18px,2.4svh,26px) 0 0!important}
+  #hero .cta-row .btn{min-height:72px!important;height:72px!important;padding:0 64px!important;font-size:20px!important;min-width:300px}
+  #hero .cta-row .btn .arw{width:1.2em;height:1.2em}
+}
+@media(max-width:999px){#hero .promise{display:none!important}}
+@media(max-width:720px){
+  #hero h1.display .range .hl{font-size:1em}
+  #hero .exhibit{width:min(72%,280px,calc(24svh * 1.63))!important;margin-top:18px!important}
+  #hero .cta-row{margin-top:18px!important}
+  #hero .cta-row .btn{min-height:60px;font-size:17px!important}
+}
+/* Dec 10 v6: desktop guarantee handwritten under the button, with a scribbled arrow */
+@media(min-width:1000px){
+  #hero .promise{line-height:1.2;margin:clamp(14px,2svh,20px) 0 0 34px!important}
+  #hero .promise-box{position:relative;display:inline-block!important;padding:0 0 0 58px!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;rotate:-2deg!important;font-family:'Caveat',cursive!important;font-size:27px!important;font-weight:600!important;letter-spacing:0!important;text-transform:none!important;color:#2B2A27!important}
+  #hero .promise-box::before{content:"";position:absolute;left:0;top:-22px;width:52px!important;height:42px;margin:0!important;border:0!important;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 48' fill='none' stroke='%23171717' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M52 42c-14 1-30-6-38-24'/%3E%3Cpath d='M6 22l8-6 5 9'/%3E%3C/svg%3E") center/contain no-repeat!important}
+  #hero .promise-box .pt{padding:0!important}
+  #hero .promise-box .pb,#hero .promise-box .pt{color:#2B2A27!important;font-weight:600}
+  #hero .promise-box .pb + .pb{color:#171717!important;font-weight:700;background:linear-gradient(to bottom,transparent 62%,rgba(255,122,26,.55) 62% 92%,transparent 92%);padding:0 .1em}
+}
+#lower .g7-card.on .g7-list li:nth-child(7)::before{animation-delay:1.65s}
+/* Dec 10: extra Apply buttons after the client DMs and the process */
+#lower .sec-cta{margin-top:clamp(36px,4.4vw,52px);display:flex;justify-content:center}
+#lower .sec-cta .btn.btn--g7{min-width:min(100%,300px);justify-content:center;border-color:#171717!important;box-shadow:5px 5px 0 #171717!important}
+@media(max-width:600px){#lower .sec-cta .btn.btn--g7{width:100%}}
+/* Dec 10 v5 mobile: bigger headline and logos, shorter button, bigger P.S. */
+@media(max-width:720px){
+  #hero h1.display{font-size:min(10.4vw,50px,12svh)!important;line-height:1.04}
+  #hero h1.display .chip{width:.8em!important;height:.8em!important;vertical-align:-.08em!important;border-radius:6px!important}
+  #hero h1.display .chip svg{width:62%;height:62%}
+  #hero h1.display .range .hl{padding:0 .1em!important}
+  #hero .cta-row .btn{width:auto!important;min-width:220px;max-width:none;padding:0 40px!important;min-height:58px;height:58px!important}
+  #hero .exhibit{width:min(66%,260px,calc(21svh * 1.63))!important}
+  #lower .sec-cta .btn.btn--g7,#lower .close .cl-go,#lower .g7-cta .btn{width:auto!important;min-width:220px;padding:0 36px!important}
+}
+@media(max-width:599px){
+  #lower .close p.cl-ps{white-space:normal;font-size:clamp(19px,5.4vw,23px)!important;line-height:1.25;max-width:none;text-wrap:balance}
+}
+/* Dec 10: numbers band removed, hero hands straight to client DMs with a yellow rule */
+#lower #dms{border-top:3px solid #171717;box-shadow:inset 0 6px 0 var(--y)}
+</style>
+  <noscript><style>.rv,#lower .rv,#lower .close h2.cl-h .cl-l{opacity:1!important;transform:none!important}#lower .tq-hl{background-size:100% 100%!important}#lower .g7-card .g7-list li::before{transform:none!important}</style></noscript>
+  </head>
+  <body>
+    <div id="progress" aria-hidden="true"></div>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+      <symbol id="mk" viewBox="0 0 684 1135">
+        <path fill="currentColor" d="M342 22c-120 0-206 84-206 210 0 62 18 112 44 156-34 34-54 78-54 130v539c0 32 24 56 56 56h320c32 0 56-24 56-56V518c0-52-20-96-54-130 26-44 44-94 44-156C548 106 462 22 342 22Zm0 78c76 0 128 52 128 132 0 44-12 82-32 112H246c-20-30-32-68-32-112 0-80 52-132 128-132Z"/>
+        <ellipse fill="#C2560E" cx="262" cy="286" rx="46" ry="30"/>
+        <ellipse fill="#C2560E" cx="422" cy="286" rx="46" ry="30"/>
+      </symbol>
+    </svg>
+
+    <header id="topbar" aria-label="Site bar">
+      <div class="wrap">
+        <a class="bar-brand" href="#hero">TNT GROUP</a>
+        <div class="bar-right">
+          <a class="btn btn--primary" data-cta="topbar-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="dk">Apply NOW</span><span class="mb">Apply Here</span></a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero">
+        <!-- preview: guilloche rosette drawn by script below (your original paths stay in your code) -->
+        <svg class="rosette" id="rosette" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" fill="none"></svg>
+        <div class="inner">
+          <span class="regmarks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <h1 class="display">
+            <span class="line">How to add</span>
+            <span class="line range"><span class="hl">30+ calls/mo</span></span>
+            <span class="line line--from">from <span class="chip chip--x" aria-hidden="true"><svg viewBox="-13.5 0 1227 1227" xmlns="http://www.w3.org/2000/svg"><path d="M714.163 519.284 1160.89 0H1055.03L667.137 450.887 357.328 0H0L468.492 681.821 0 1226.37H105.866L515.491 750.218 842.672 1226.37H1200L714.163 519.284ZM569.165 687.828 521.697 619.934 144.011 79.6944H306.615L611.412 515.685 658.88 583.579 1055.08 1150.3H892.476L569.165 687.828Z"/></svg></span><span class="vh">X </span><span class="chip chip--in chip--librand" aria-hidden="true"><svg viewBox="3 3 18 18" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286z"/><path d="M5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065z"/><path d="M7.119 20.452H3.555V9h3.564v11.452z"/></svg></span><span class="vh"> and LinkedIn</span>?</span>
+          </h1>
+          <p class="sub">Founders. We will build your LinkedIn &amp; X personal brand and content system, send signal-based cold DMs to your dream clients at scale, and book you 30+ qualified sales calls a month, <span class="pf">or you pay $0</span>.</p>
+          <figure class="exhibit rv" aria-label="Client DM with first 2 weeks of results">
+            <div class="ex-frame">
+              <picture><source media="(max-width:999px)" srcset="img/hero-m.webp" width="1770" height="1088"><img src="img/hero.webp" width="1770" height="2445" alt="Client DM with X analytics for the first 2 weeks of posting: 110.7K impressions, 6.4% engagement rate, 7K engagements and 1.3K profile visits. Client name hidden." loading="eager" fetchpriority="high" decoding="async"></picture>
+            </div>
+          </figure>
+
+          <div class="cta-row">
+            <a class="btn btn--primary" data-cta="hero-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="lbl">Apply here</span><svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <p class="promise"><span class="promise-box"><span class="pt"><span class="pb">Not 100% satisfied in the first 30 days?</span> <span class="pb">You pay $0.</span></span></span></p>
+        </div>
+      </section>
+    </main>
+
+    <div id="lower">
+      <!-- 02 / CLIENT DMS (screenshots) -->
+      <section class="sec alt" id="dms">
+        <div class="wrap">
+          <div class="label rv"><b>01</b> / Client DMs</div>
+          <h2 class="h2 rv">A word from <em>our clients&hellip;</em></h2>
+          <p class="lede rv">Messages from our clients. Some names are hidden at their request.</p>
+          <div class="dm-wall rv">
+            <figure class="dm" data-c3="0" data-o3="0" data-c2="0" data-o2="0" style="--fill:#1c1d21">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-01.webp" width="760" height="570" alt="Client Slack message: 14 booked calls so far, and the Claude skill lead magnet did really well" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="1" data-o3="0" data-c2="1" data-o2="0" style="--fill:#1c1d21">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-02.webp" width="760" height="685" alt="Client Slack message: got our first whale from LinkedIn, a two-person Amazon CTV and paid ads agency" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="2" data-o3="2" data-c2="1" data-o2="4" style="--fill:#030507">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-03.webp" width="760" height="752" alt="X DM from a client: a friend of mine, a GTM agency owner, would like to talk to you" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="0" data-o3="2" data-c2="0" data-o2="2" style="--fill:#0c1013">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-04.webp" width="760" height="439" alt="WhatsApp chat: a post hits 723 likes and the client replies on fire Noel" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="2" data-o3="3" data-c2="1" data-o2="1" style="--fill:#0a1015">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-05.webp" width="760" height="637" alt="WhatsApp message: a client recommended us to a lead gen agency owner for her own business" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="2" data-o3="1" data-c2="1" data-o2="3" style="--fill:#0c1215">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-06.webp" width="760" height="711" alt="WhatsApp message: a client introduces us to another founder who needs more outbound and thought leadership" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="2" data-o3="0" data-c2="1" data-o2="2" style="--fill:#030303">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-07.webp" width="760" height="643" alt="X DM from Anthony: broke the record last week, 19 calls not counting one" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="1" data-o3="2" data-c2="0" data-o2="3" style="--fill:#1c1d21">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-08.webp" width="760" height="1112" alt="Client Slack thread: bigger accounts are copying our content, and we got a booking from X" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="1" data-o3="1" data-c2="0" data-o2="4" style="--fill:#1c1d21">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-09.webp" width="760" height="876" alt="Client Slack message: well done my friend, with a new Calendly booking from X attached" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="0" data-o3="3" data-c2="1" data-o2="5" style="--fill:#1c1d21">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-10.webp" width="760" height="681" alt="Client Slack message: the conversion rate from LinkedIn is unreal, the 50K+ impressions post got us 3 booked calls" loading="lazy" decoding="async"></button>
+            </figure>
+            <figure class="dm" data-c3="0" data-o3="1" data-c2="0" data-o2="1" style="--fill:#1b1c20">
+              <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-11.webp" width="760" height="1033" alt="Client message with X analytics for the first 2 weeks of posting: 110.7K impressions, 7K engagements, 1.3K profile visits" loading="lazy" decoding="async"></button>
+            </figure>
+          </div>
+          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-dms" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply here<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </section>
+
+      <!-- 04 / WHAT YOU GET -->
+      <section class="sec" id="what">
+        <div class="wrap">
+          <div class="label rv"><b>02</b> / What you get</div>
+          <h2 class="h2 rv">Everything you need, <em>done for you.</em></h2>
+          <p class="lede rv">We run the research, the writing, the engagement and the signal-based DMs to your dream clients at scale. You review it in about 45 minutes a month. <b>Pick LinkedIn, X, or both.</b></p>
+          <div class="wg rv" data-show="li">
+            <div class="wg-tog" role="group" aria-label="Show plan for">
+              <button type="button" data-plat="li" aria-pressed="true">LinkedIn</button><button type="button" data-plat="x" aria-pressed="false">X</button>
+            </div>
+            <table class="wg-t">
+              <thead><tr><th scope="col"><span class="vh">Included</span></th><th scope="col"><span class="wy-ic wy-ic--in"><svg viewBox="3 3 18 18" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286z"/><path d="M5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065z"/><path d="M7.119 20.452H3.555V9h3.564v11.452z"/></svg></span><span>LinkedIn</span></th><th scope="col"><span class="wy-ic wy-ic--x"><svg viewBox="-13.5 0 1227 1227" aria-hidden="true"><path d="M714.163 519.284 1160.89 0H1055.03L667.137 450.887 357.328 0H0L468.492 681.821 0 1226.37H105.866L515.491 750.218 842.672 1226.37H1200L714.163 519.284ZM569.165 687.828 521.697 619.934 144.011 79.6944H306.615L611.412 515.685 658.88 583.579 1055.08 1150.3H892.476L569.165 687.828Z"/></svg></span><span>X</span></th></tr></thead>
+              <tbody><tr class="wg-g"><th colspan="3" scope="colgroup">Content</th></tr><tr><th scope="row"><span class="wg-l">Posts in your voice</span><span class="wg-d">Written from your interview and past posts</span></th><td>5 a week</td><td>10 a week, incl. threads</td></tr><tr><th scope="row"><span class="wg-l">Cold DM scripts and follow-ups</span><span class="wg-d">Opening DMs and follow-up sequences, written in your voice for your Dream 1200</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Lead magnet</span><span class="wg-d">Asset (PDF, prompt library, 1:1 audit and more)</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Infographics and animations</span><span class="wg-d">Designed in-house to stop the scroll: carousels, infographics and short animations</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Profile optimization</span><span class="wg-d">Headline, about and featured, rewritten to convert</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Approval and scheduling</span><span class="wg-d">Nothing goes live without your yes</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr class="wg-g"><th colspan="3" scope="colgroup">Pipeline</th></tr><tr><th scope="row"><span class="wg-l">Dream-client list</span><span class="wg-d">Your ideal accounts and decision-makers, mapped and prioritised</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Engagement and replies</span><span class="wg-d">Replies on your posts and comments on key voices in your niche</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Warm-lead capture</span><span class="wg-d">Everyone who engages with your posts, sorted into leads worth a DM</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Signal-based outreach</span><span class="wg-d">We watch your Dream 1200 for buying signals (funding, new hires, job changes) and DM them at scale, at the right moment</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Tracking and iteration</span><span class="wg-d">We track what turns into leads and double down on it</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr class="wg-g"><th colspan="3" scope="colgroup">Strategy</th></tr><tr><th scope="row"><span class="wg-l">Category positioning</span><span class="wg-d">The market you want to own and the ideas you become known for</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Market and competitor research</span><span class="wg-d">What competitors publish, what earns engagement and what&rsquo;s trending</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr><tr><th scope="row"><span class="wg-l">Monthly strategy call</span><span class="wg-d">30 minutes to review results and set next month&rsquo;s angles</span></th><td><span class="wg-opt">Optional</span></td><td><span class="wg-opt">Optional</span></td></tr><tr class="wg-g"><th colspan="3" scope="colgroup">Support</th></tr><tr><th scope="row"><span class="wg-l">Direct line to us</span><span class="wg-d">WhatsApp or Slack, no tickets</span></th><td><span class="wg-ck" aria-label="Included">&#10003;</span></td><td><span class="wg-ck" aria-label="Included">&#10003;</span></td></tr></tbody>
+            </table>
+          </div>
+          <p class="wg-note rv">This is the setup that works for most founders. Every plan is built around your goals and stage, and we&rsquo;ll recommend the right fit on your call.</p>
+        </div>
+      </section>
+
+      <!-- 05 / THE FIRST 7 DAYS (guarantee) -->
+      <section class="sec g7" id="guarantee">
+        <div class="wrap g7-grid">
+          <div class="g7-copy">
+            <div class="label rv"><b>03</b> / The first 30 days</div>
+            <h2 class="g7-h rv">Not 100% satisfied in <span class="g7-o">the first 30&nbsp;days?</span> <span class="g7-n">You pay nothing.</span></h2>
+            <p class="g7-p rv">Within 30 days you&rsquo;ll have a full week of finished work in your hands. Not 100% satisfied in the first 30 days? Walk away and you don&rsquo;t pay a cent.</p>
+            <div class="g7-cta rv"><a class="btn btn--g7" data-cta="guarantee" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="dk">Apply NOW</span><span class="mb">Apply Here</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+          </div>
+          <aside class="g7-card rv" aria-label="What you get in your first 30 days">
+            <div class="g7-card-h"><span>Month one</span><span><b>Days 1</b> to 30</span></div>
+            <p class="g7-sub">In your first 30 days you get:</p>
+            <ul class="g7-list">
+            <li><b>20+ LinkedIn posts</b>, written in your voice and ready to publish</li>
+            <li><b>A conversion-ready profile:</b> headline, About section and Featured links rewritten to turn visitors into leads</li>
+            <li><b>Your first lead magnet</b>, built to get the right people into your DMs</li>
+            <li><b>Your content strategy:</b> pillars, angles and a posting plan for the month</li>
+            <li><b>Your Dream 1200 list:</b> the decision-makers on LinkedIn and X who fit your ICP, mapped and prioritised</li>
+            <li><b>Cold DM scripts</b>, plus follow-up scripts, written for your Dream 1200</li>
+            <li><b>Signal-based outreach, live:</b> DMs going out to your dream clients at scale, turning into booked calls</li>
+          </ul>
+            <div class="g7-card-f"><span class="g7-pay">If you don&rsquo;t love it, you pay:</span><b>$0</b></div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- 01 / PAIN POINTS -->
+      <section class="sec" id="pain">
+        <div class="wrap">
+          <div class="label rv"><b>04</b> / Pain points</div>
+          <h2 class="h2 rv">Why your content <em>doesn&rsquo;t book calls.</em></h2>
+          <p class="lede rv">Have you ever wondered why you can&rsquo;t seem to get clients via LinkedIn and X? Here&rsquo;s why:</p>
+
+          <div class="grid4 rv">
+            <div class="card">
+              <svg class="icon-svg" viewBox="0 0 24 24">
+                <rect class="accent" x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+              <h3>You post only when inspiration strikes</h3>
+              <p><span class="dk">Inconsistent posting kills reach. You need to do enough volume so that the odds of breaking out on the timeline work in your favour.</span><span class="mb">Inconsistent posting kills reach. Volume puts the odds in your favour.</span></p>
+            </div>
+
+            <div class="card">
+              <svg class="icon-svg" viewBox="0 0 24 24">
+                <rect class="accent" x="4" y="8" width="16" height="12" rx="2"></rect>
+                <rect x="4" y="8" width="16" height="12" rx="2"></rect>
+                <path d="M2 14h2"></path><path d="M20 14h2"></path>
+                <path d="M15 8V5a3 3 0 0 0-6 0v3"></path>
+                <line x1="9" y1="13" x2="9.01" y2="13"></line>
+                <line x1="15" y1="13" x2="15.01" y2="13"></line>
+              </svg>
+              <h3>ChatGPT writes your posts</h3>
+              <p> <span class="dk">Your posts need to be written in YOUR OWN voice and offer tangible value. AI slop and generic mass writers are killing your brand.</span><span class="mb">Posts need YOUR voice and real value. AI slop kills your brand.</span> </p>
+            </div>
+
+            <div class="card">
+              <svg class="icon-svg" viewBox="0 0 24 24">
+                <path class="accent" d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                <line x1="12" y1="1" x2="12" y2="23"></line>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+              </svg>
+              <h3>Likes, but no clients</h3>
+              <p><span class="dk">There are accounts with 50,000+ followers getting a few calls per month. There are also accounts with 2-5k followers booking 12+ calls per week. You need content that solves problems for your audience. You need content that converts viewers into buyers.</span><span class="mb">Some accounts with 50,000+ followers get a few calls a month. Others with 2-5k book 12+ a week. You need content that converts.</span></p>
+            </div>
+            <div class="card">
+              <svg class="icon-svg" viewBox="0 0 24 24">
+                <circle class="accent" cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="9"></circle>
+                <circle cx="12" cy="12" r="5"></circle>
+                <circle cx="12" cy="12" r="1"></circle>
+              </svg>
+              <h3>You wait for clients to find you</h3>
+              <p><span class="dk">Content alone is slow. Your dream clients are raising rounds, hiring and switching jobs right now, and nobody is in their DMs at that moment. That&rsquo;s where the calls come from.</span><span class="mb">Content alone is slow. The calls come from DMing dream clients the moment they show buying signals.</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 03 / HOW WE SOLVE IT -->
+      <section class="sec alt" id="playbook">
+        <div class="wrap">
+          <div class="label rv"><b>05</b> / How we solve it</div>
+          <h2 class="h2 rv">Highest ROI asset in 2027: <em>your personal brand.</em></h2>
+          <p class="lede rv"> <span class="dk">Here is the exact process we use to help our clients grow their personal brands, become authorities in their niche and turn LinkedIn and X into booked sales calls with signal-based DMs to their dream clients:</span><span class="mb">The exact process behind our clients&rsquo; brands, authority and booked calls on LinkedIn and X:</span> </p>
+
+          <div class="flow rv">
+            <div class="step-row">
+              <div class="step-ic">
+                <svg class="icon-svg" style="margin:0;" viewBox="0 0 24 24">
+                  <path d="M12 2a4 4 0 0 1 4 4v2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2h2V6a4 4 0 0 1 4-4z"></path>
+                </svg>
+              </div>
+              <div class="step-txt">
+                <span class="code">STEP 01</span>
+                <h3>Your voice</h3>
+                <p><span class="dk">We map your voice during our onboarding interview and we extract your writing style from previous posts to establish a baseline. We also study your competitors and founders whose writing you like.</span><span class="mb">We map your voice in an onboarding interview and from your past posts, then study your competitors.</span></p>
+              </div>
+            </div>
+
+            <div class="step-row">
+              <div class="step-ic">
+                <svg class="icon-svg" style="margin:0;" viewBox="0 0 24 24">
+                  <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+                  <line x1="9" y1="3" x2="9" y2="18"></line>
+                  <line x1="15" y1="6" x2="15" y2="21"></line>
+                </svg>
+              </div>
+              <div class="step-txt">
+                <span class="code">STEP 02</span>
+                <h3>Content pillars</h3>
+                <p><span class="dk">We listen to your ideas and conduct in-depth market research to understand what works in your niche. We come back with 3-5 content pillars and 3 post examples written in your voice within 24-48h.</span><span class="mb">We research your niche and come back with 3-5 content pillars and 3 sample posts in 24-48h.</span></p>
+              </div>
+            </div>
+
+            <div class="step-row">
+              <div class="step-ic">
+                <svg class="icon-svg" style="margin:0;" viewBox="0 0 24 24">
+                  <path d="M22 2L11 13"></path>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </div>
+              <div class="step-txt">
+                <span class="code">STEP 03</span>
+                <h3>Written, approved and scheduled</h3>
+                <p><span class="dk">Posts are drafted in batches, then sent to you for approval. Once you sign them off, we schedule 4 weeks&rsquo; worth of content across LinkedIn and X. Nothing goes live without your approval.</span><span class="mb">Posts are drafted in batches and sent for approval. Then we schedule 4 weeks of content. Nothing goes live without your yes.</span></p>
+              </div>
+            </div>
+
+            <div class="step-row">
+              <div class="step-ic">
+                <svg class="icon-svg" style="margin:0;" viewBox="0 0 24 24">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                </svg>
+              </div>
+              <div class="step-txt">
+                <span class="code">STEP 04</span>
+                <h3>Signal-based outreach and booked calls</h3>
+                <p><span class="dk">We map your dream clients, watch for buying signals (funding, new hires, job changes) and cold DM 1,200 of them each month. We track every reply and booked call, and double down on what converts. The pipeline gets heavier each month.</span><span class="mb">We cold DM your 1,200 dream clients each month when they show buying signals, track every booked call and double down on what converts.</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-playbook" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply here<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+        </div>
+      </section>
+
+      <!-- 06 / TESTIMONIALS -->
+      <section class="sec" id="testimonial">
+        <div class="wrap">
+          <div class="label rv"><b>06</b> / Testimonials</div>
+          <figure class="tq rv">
+            <blockquote>
+              <p>&ldquo;We used to rely mostly on paid ads and referrals. Within 5 weeks, we booked <span class="tq-hl">37&nbsp;calls via&nbsp;LinkedIn</span>.&rdquo;</p>
+            </blockquote>
+            <figcaption>
+              <span class="tq-av" aria-hidden="true">EM</span>
+              <span class="tq-who"><b>Evan Mitchell</b><span class="tq-role">CEO, Pharia</span></span>
+            </figcaption>
+          </figure>
+
+          <!-- Testimonial gallery -->
+          <div class="tq-grid rv" role="list" aria-label="Client testimonials">
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>Noel captured my voice in a way that makes me <span class="tq-hl">want to publish as much content as possible</span>. My main fear was generic and AI. Glad that isn&rsquo;t an issue.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">J</span><span><b>Jason</b>Founder, Dingo</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>I was getting 1-2 reactions on LinkedIn and using X mostly for news, with no real strategy. Since we started with these guys, we&rsquo;ve <span class="tq-hl">grown both platforms into actual channels</span> for my business.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">S</span><span><b>Sebastian</b>CEO, ShortByte</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>I was worried because we&rsquo;re in a very tight niche, but he nailed it. Zero issues. My personal LinkedIn <span class="tq-hl">went from 150 followers to around 3,000 in 2 months</span>. Leads came through outreach first, then more and more through content.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">L</span><span><b>Lucas</b>Founder and CEO, Biolinq<br>CMO, NovoDigitals Group</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>I spend maybe <span class="tq-hl">30-40 min every month</span> or so checking on what Noel and his team are doing. Our relationship has been amazing, really responsive to feedback.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">N</span><span><b>Nico</b>CEO, MediaLab</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>We were blessed with <span class="tq-hl">more booked calls than we could handle</span> at the time. Best problem to have.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">M</span><span><b>Marco</b>CMO, LeadMaster</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>When we first started I told Noel that I have <span class="tq-hl">0 time</span> to focus on this. His performance was outstanding given that I gave him almost no context.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">S</span><span><b>Stephan</b>Founder, Lumeo</span></figcaption>
+            </figure>
+            <figure class="tq-card" role="listitem">
+              <span class="tq-mk" aria-hidden="true">&ldquo;</span>
+              <blockquote><p>Noel helped us with content through our <span class="tq-hl">Series A</span> period (super busy time) without feeling like we had another thing to worry about.</p></blockquote>
+              <figcaption class="tq-credit"><span class="tq-av-sm" aria-hidden="true">G</span><span><b>Gabriel</b>Founder, StarkIO</span></figcaption>
+            </figure>
+          </div>
+          <p class="tq-swipe" aria-hidden="true">Swipe for more &rarr;</p>
+        </div>
+      </section>
+
+      <!-- 07 / FAQ -->
+      <section class="sec alt" id="faq">
+        <div class="wrap faq-grid">
+          <div class="faq-head">
+            <div class="label rv"><b>07</b> / FAQ</div>
+            <h2 class="h2 rv">Questions, <em>answered.</em></h2>
+            <p class="lede rv">The short version of how it works, what you get and what it takes from you.</p>
+          </div>
+          <div class="faq">
+            <details class="faq-i rv" open>
+              <summary><h3>What do you do?</h3></summary>
+              <p>We are a done-for-you personal branding and ghostwriting service for founders on LinkedIn and X. We research your market, write posts in your voice, run engagement, and send signal-based DMs to your dream clients at scale to turn the attention into booked sales calls.</p>
+            </details>
+            <details class="faq-i rv">
+              <summary><h3>What do I get each week?</h3></summary>
+              <p>On LinkedIn: 5 posts a week in your voice, a lead magnet, engagement and replies, and profile optimization. On X: 10 posts a week including threads, a lead magnet thread, engagement, and profile optimization. Every plan also includes market and competitor research, a Dream 1200 list, signal-based DMs to your dream clients at scale with follow-ups, tracking and iteration, and a direct line to us.</p>
+            </details>
+            <details class="faq-i rv">
+              <summary><h3>How much of my time does it take?</h3></summary>
+              <p>About 45 minutes a month. We interview you, capture how you think and talk, and handle the rest. Nothing goes live without your yes.</p>
+            </details>
+            <details class="faq-i rv">
+              <summary><h3>How does the 30-day guarantee work?</h3></summary>
+              <p>Within 30 days you get 20+ LinkedIn posts, a conversion-ready profile, your first lead magnet, your content strategy, a Dream 1200 list of your ideal clients, and cold DM and follow-up scripts. If you are not 100% satisfied in the first 30 days, you walk away and pay nothing.</p>
+            </details>
+            <details class="faq-i rv">
+              <summary><h3>What results have clients seen?</h3></summary>
+              <p>Results from real client messages on this page: one post that reached 68K+ impressions and booked 3 calls, 19 calls booked in one week, a LinkedIn account grown from 150 to 4,497 followers in 2 months, and 37 calls booked via LinkedIn within 5 weeks. We have served 131+ clients. Results vary by offer and market.</p>
+            </details>
+            <details class="faq-i rv">
+              <summary><h3>How do I get started?</h3></summary>
+              <p>Apply on this page. You answer 3 short questions, then book a 30-minute call. If we are a fit, your first 7 days start right after.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- CLOSE -->
+      <section class="sec close" id="contact">
+        <div class="wrap">
+          <div class="cl-grid">
+            <div class="cl-copy">
+              <div class="label rv"><b>08</b> / Get started</div>
+              <h2 class="cl-h rv"><span class="cl-l">The best time to start was 4&nbsp;years ago.</span> <span class="cl-l">The second best time is&nbsp;now.</span></h2>
+              <div class="cl-act">
+              <div class="rv"><a class="btn btn--g7 cl-go" data-cta="close-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Start your application<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+              <p class="cl-ps rv"><b>P.S.</b> We need just <span class="ps-hl">45 minutes</span> of your time, once a month. That&rsquo;s it.</p></div>
+            </div>
+            <div class="cl-seal rv">
+            <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Seal">
+              <circle cx="200" cy="200" r="190" fill="#F7F7F5" stroke="#171717" stroke-width="8"/>
+              <circle cx="200" cy="200" r="174" fill="none" stroke="#171717" stroke-width="2"/>
+              <g class="seal-stars" fill="#171717"><polygon points="200.0,37.0 203.6,47.0 214.3,47.4 205.9,53.9 208.8,64.1 200.0,58.2 191.2,64.1 194.1,53.9 185.7,47.4 196.4,47.0"/><polygon points="315.3,84.7 310.8,94.4 318.0,102.2 307.5,100.9 302.3,110.2 300.3,99.7 289.8,97.7 299.1,92.5 297.8,82.0 305.6,89.2"/><polygon points="363.0,200.0 353.0,203.6 352.6,214.3 346.1,205.9 335.9,208.8 341.8,200.0 335.9,191.2 346.1,194.1 352.6,185.7 353.0,196.4"/><polygon points="315.3,315.3 305.6,310.8 297.8,318.0 299.1,307.5 289.8,302.3 300.3,300.3 302.3,289.8 307.5,299.1 318.0,297.8 310.8,305.6"/><polygon points="200.0,363.0 196.4,353.0 185.7,352.6 194.1,346.1 191.2,335.9 200.0,341.8 208.8,335.9 205.9,346.1 214.3,352.6 203.6,353.0"/><polygon points="84.7,315.3 89.2,305.6 82.0,297.8 92.5,299.1 97.7,289.8 99.7,300.3 110.2,302.3 100.9,307.5 102.2,318.0 94.4,310.8"/><polygon points="37.0,200.0 47.0,196.4 47.4,185.7 53.9,194.1 64.1,191.2 58.2,200.0 64.1,208.8 53.9,205.9 47.4,214.3 47.0,203.6"/><polygon points="84.7,84.7 94.4,89.2 102.2,82.0 100.9,92.5 110.2,97.7 99.7,99.7 97.7,110.2 92.5,100.9 82.0,102.2 89.2,94.4"/></g>
+              <circle cx="200" cy="200" r="122" fill="#171717" stroke="#FF7A1A" stroke-width="6"/>
+              <g class="seal-head"><defs><linearGradient id="vis-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3B8"/><stop offset=".4" stop-color="#FFD23F"/><stop offset="1" stop-color="#F2A81C"/></linearGradient><pattern id="ht" width="2.60" height="2.60" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><circle cx="1.30" cy="1.30" r="0.88" fill="#171717"/></pattern><clipPath id="head-c"><path d="M190.0 97.0 L189.3 97.7 L176.7 101.1 L168.5 104.3 L161.7 108.2 L158.0 110.8 L156.6 112.2 L153.7 114.5 L150.8 117.4 L147.1 122.1 L145.5 124.2 L142.2 129.6 L140.1 133.9 L138.6 137.7 L137.9 140.4 L137.2 143.9 L136.7 145.0 L136.2 145.5 L136.0 145.5 L136.0 167.8 L136.2 167.8 L136.7 168.3 L137.2 169.4 L137.9 173.1 L139.0 176.1 L140.0 177.8 L142.0 180.2 L142.6 181.2 L143.2 182.8 L143.5 184.3 L143.8 187.9 L143.7 189.2 L143.1 190.5 L141.8 192.1 L140.6 194.0 L140.4 195.2 L140.4 196.7 L140.8 198.3 L142.6 200.8 L143.1 201.8 L144.0 204.8 L144.0 205.8 L143.3 209.0 L143.5 213.9 L144.3 218.8 L145.6 228.9 L145.7 231.2 L146.2 234.4 L146.3 236.6 L147.7 245.8 L147.6 247.7 L147.0 251.2 L145.8 255.1 L143.9 260.7 L142.8 264.8 L142.6 266.9 L142.8 268.2 L143.3 269.7 L144.9 272.4 L146.5 274.4 L150.4 278.3 L156.3 282.0 L161.4 285.0 L163.7 286.8 L166.8 288.8 L179.9 298.8 L185.2 302.0 L187.2 302.7 L190.0 304.1 L193.1 305.4 L196.0 306.8 L200.6 308.6 L203.2 309.7 L203.9 310.4 L204.0 310.9 L206.9 310.9 L207.1 310.2 L207.8 309.6 L211.9 307.4 L214.9 305.4 L218.9 303.1 L222.3 300.6 L225.4 298.7 L226.8 297.6 L229.0 295.6 L231.2 293.9 L243.0 278.9 L246.8 273.4 L250.1 268.1 L251.2 266.0 L251.7 264.4 L252.0 262.9 L252.0 258.0 L251.0 249.9 L251.0 245.5 L253.4 234.4 L253.9 232.6 L254.5 229.6 L255.0 227.8 L258.2 211.7 L258.5 208.1 L258.2 206.2 L257.6 204.1 L257.7 202.1 L258.3 200.7 L259.8 198.8 L260.3 197.5 L260.5 196.5 L260.5 195.3 L260.2 194.1 L259.3 192.5 L257.2 189.7 L256.9 188.5 L256.9 186.9 L257.3 184.5 L257.9 182.9 L260.3 180.5 L261.4 178.3 L262.4 174.4 L263.7 167.8 L264.3 166.2 L264.9 165.9 L264.9 146.7 L264.7 146.5 L264.4 146.0 L263.6 143.4 L262.5 138.9 L259.8 131.7 L256.5 126.0 L253.7 122.1 L251.2 119.0 L244.5 112.3 L241.3 109.8 L238.3 107.6 L234.6 105.4 L231.3 103.8 L222.5 100.5 L218.8 99.4 L215.4 98.7 L212.8 97.8 L211.2 97.5 L210.6 97.2 L210.5 97.0Z"/></clipPath><clipPath id="vis-c"><path d="M143.6 176.3 L143.5 180.0 L144.1 182.8 L144.1 186.5 L145.1 190.7 L146.3 193.0 L146.7 194.5 L147.2 195.4 L148.1 196.6 L149.2 197.7 L150.3 198.2 L154.5 199.1 L160.4 199.1 L163.1 199.6 L173.8 199.6 L176.0 199.2 L178.0 199.0 L178.9 198.8 L179.7 198.3 L182.4 197.1 L186.1 194.9 L188.2 193.2 L189.5 191.0 L191.0 189.1 L191.1 188.7 L193.0 185.8 L193.8 183.9 L194.7 182.1 L195.4 179.6 L196.5 176.9 L197.0 176.0 L197.7 175.4 L198.8 175.0 L203.8 175.0 L204.9 175.4 L205.5 176.0 L207.2 179.1 L207.8 181.9 L208.6 183.9 L209.4 186.4 L210.3 187.7 L211.1 189.5 L213.2 192.4 L214.3 193.4 L215.4 194.1 L217.5 196.1 L219.1 197.1 L220.8 197.7 L227.6 199.1 L233.5 199.1 L235.7 199.6 L237.8 199.6 L240.5 199.1 L244.8 199.1 L247.0 198.6 L249.6 198.5 L251.0 198.2 L252.1 197.6 L253.2 196.5 L254.4 194.5 L256.1 190.1 L256.8 186.5 L256.9 182.8 L257.4 180.0 L257.3 177.4 L256.6 173.8 L256.0 172.1 L254.9 170.5 L252.1 168.4 L248.5 166.7 L246.0 165.9 L244.2 165.1 L239.6 163.9 L238.2 163.4 L234.7 162.7 L233.1 162.3 L232.1 161.8 L227.0 160.5 L222.8 160.4 L216.3 159.4 L203.5 159.4 L200.7 158.8 L199.2 158.9 L196.9 159.4 L188.4 159.4 L185.7 159.9 L183.0 160.0 L181.4 160.4 L178.8 160.7 L176.0 161.5 L173.9 161.6 L170.1 162.5 L166.9 162.7 L157.4 165.0 L153.0 166.7 L147.7 169.5 L145.0 172.2 L144.5 173.2Z"/></clipPath></defs><path d="M190.0 97.0 L189.3 97.7 L176.7 101.1 L168.5 104.3 L161.7 108.2 L158.0 110.8 L156.6 112.2 L153.7 114.5 L150.8 117.4 L147.1 122.1 L145.5 124.2 L142.2 129.6 L140.1 133.9 L138.6 137.7 L137.9 140.4 L137.2 143.9 L136.7 145.0 L136.2 145.5 L136.0 145.5 L136.0 167.8 L136.2 167.8 L136.7 168.3 L137.2 169.4 L137.9 173.1 L139.0 176.1 L140.0 177.8 L142.0 180.2 L142.6 181.2 L143.2 182.8 L143.5 184.3 L143.8 187.9 L143.7 189.2 L143.1 190.5 L141.8 192.1 L140.6 194.0 L140.4 195.2 L140.4 196.7 L140.8 198.3 L142.6 200.8 L143.1 201.8 L144.0 204.8 L144.0 205.8 L143.3 209.0 L143.5 213.9 L144.3 218.8 L145.6 228.9 L145.7 231.2 L146.2 234.4 L146.3 236.6 L147.7 245.8 L147.6 247.7 L147.0 251.2 L145.8 255.1 L143.9 260.7 L142.8 264.8 L142.6 266.9 L142.8 268.2 L143.3 269.7 L144.9 272.4 L146.5 274.4 L150.4 278.3 L156.3 282.0 L161.4 285.0 L163.7 286.8 L166.8 288.8 L179.9 298.8 L185.2 302.0 L187.2 302.7 L190.0 304.1 L193.1 305.4 L196.0 306.8 L200.6 308.6 L203.2 309.7 L203.9 310.4 L204.0 310.9 L206.9 310.9 L207.1 310.2 L207.8 309.6 L211.9 307.4 L214.9 305.4 L218.9 303.1 L222.3 300.6 L225.4 298.7 L226.8 297.6 L229.0 295.6 L231.2 293.9 L243.0 278.9 L246.8 273.4 L250.1 268.1 L251.2 266.0 L251.7 264.4 L252.0 262.9 L252.0 258.0 L251.0 249.9 L251.0 245.5 L253.4 234.4 L253.9 232.6 L254.5 229.6 L255.0 227.8 L258.2 211.7 L258.5 208.1 L258.2 206.2 L257.6 204.1 L257.7 202.1 L258.3 200.7 L259.8 198.8 L260.3 197.5 L260.5 196.5 L260.5 195.3 L260.2 194.1 L259.3 192.5 L257.2 189.7 L256.9 188.5 L256.9 186.9 L257.3 184.5 L257.9 182.9 L260.3 180.5 L261.4 178.3 L262.4 174.4 L263.7 167.8 L264.3 166.2 L264.9 165.9 L264.9 146.7 L264.7 146.5 L264.4 146.0 L263.6 143.4 L262.5 138.9 L259.8 131.7 L256.5 126.0 L253.7 122.1 L251.2 119.0 L244.5 112.3 L241.3 109.8 L238.3 107.6 L234.6 105.4 L231.3 103.8 L222.5 100.5 L218.8 99.4 L215.4 98.7 L212.8 97.8 L211.2 97.5 L210.6 97.2 L210.5 97.0Z" fill="#FF7A1A"/><g clip-path="url(#head-c)"><path d="M257.5 195.9 L256.8 195.5 L256.1 195.5 L255.6 195.7 L255.1 196.3 L254.5 197.5 L253.2 198.8 L250.7 199.8 L248.5 199.7 L246.0 200.2 L241.5 200.2 L238.1 201.1 L236.3 200.8 L234.8 200.9 L232.3 200.2 L226.4 200.2 L221.3 199.2 L219.5 199.2 L219.2 199.5 L219.1 200.8 L219.2 201.0 L220.5 201.1 L223.1 202.0 L223.9 202.5 L225.3 202.5 L226.6 203.1 L227.1 203.0 L227.8 202.6 L228.4 202.6 L229.2 203.0 L229.7 203.1 L231.5 202.3 L233.4 201.7 L234.5 201.7 L235.8 202.5 L236.0 202.5 L237.3 201.8 L237.7 201.7 L238.1 202.1 L238.5 203.1 L239.9 204.7 L240.5 204.7 L241.8 203.8 L242.1 204.0 L242.1 204.5 L241.1 205.4 L240.6 206.2 L240.1 206.2 L239.3 205.3 L238.3 205.3 L237.9 205.7 L237.5 206.5 L237.4 207.5 L238.1 208.8 L238.5 209.7 L239.1 210.5 L239.3 211.1 L237.7 212.9 L236.8 213.1 L236.4 213.4 L236.4 213.9 L236.0 214.4 L235.0 214.7 L234.4 215.6 L233.8 215.5 L233.4 215.0 L232.7 214.7 L231.9 213.5 L230.2 212.5 L227.8 213.4 L226.9 214.2 L226.4 214.2 L224.8 213.4 L224.2 212.4 L223.7 212.1 L223.1 212.2 L222.7 212.9 L222.1 212.9 L221.4 212.4 L219.8 211.8 L219.2 211.3 L217.7 211.1 L216.9 210.1 L216.5 210.0 L215.9 210.3 L215.4 210.9 L215.0 212.1 L214.1 213.1 L213.1 213.1 L212.0 212.9 L211.7 213.1 L211.7 213.6 L212.1 214.2 L213.7 216.0 L215.1 216.7 L215.8 217.2 L216.2 217.9 L216.3 218.7 L216.0 219.3 L215.4 219.5 L214.7 219.2 L214.1 217.7 L213.5 217.0 L211.7 216.2 L210.0 216.6 L207.5 214.4 L207.2 214.2 L206.7 214.5 L206.8 215.0 L207.3 215.8 L207.2 216.6 L206.1 218.0 L205.4 218.4 L204.9 218.4 L204.4 217.4 L203.7 217.2 L202.7 218.2 L201.3 218.7 L201.0 218.5 L200.7 217.6 L200.0 217.0 L199.6 215.7 L198.6 215.2 L198.6 214.7 L199.0 214.1 L199.4 214.0 L200.4 214.7 L201.0 214.6 L202.0 213.9 L202.9 213.7 L203.5 212.5 L203.9 212.5 L204.7 213.1 L205.3 213.1 L205.5 212.7 L205.1 211.9 L205.0 211.3 L205.1 211.0 L205.6 210.7 L206.7 210.9 L208.2 210.9 L209.4 211.9 L210.1 211.7 L210.3 211.5 L210.3 209.8 L210.5 209.6 L211.3 209.4 L211.3 208.8 L210.2 207.2 L207.4 204.4 L206.9 204.3 L206.3 204.5 L205.1 205.9 L204.8 206.8 L204.5 207.1 L203.2 207.4 L203.1 208.4 L202.8 208.8 L201.8 209.1 L201.9 210.0 L202.6 210.9 L202.9 211.7 L202.5 211.9 L201.4 212.1 L200.8 212.7 L200.3 212.7 L197.9 211.4 L196.7 211.3 L196.3 211.0 L196.3 210.5 L196.5 209.2 L196.3 208.0 L196.7 207.9 L197.4 208.4 L198.0 208.4 L198.7 207.8 L199.0 207.2 L198.6 206.6 L197.6 206.1 L197.3 205.4 L196.3 205.2 L195.3 204.1 L194.7 204.1 L194.3 204.3 L194.1 205.1 L194.1 205.6 L195.0 206.0 L195.3 206.5 L195.3 206.9 L194.3 207.5 L193.7 208.4 L193.3 208.4 L192.8 207.9 L192.8 207.6 L193.6 206.7 L193.8 205.8 L192.4 205.6 L192.0 206.5 L190.2 208.2 L189.8 208.2 L189.4 207.6 L188.7 207.1 L187.7 208.0 L185.9 208.6 L185.4 209.2 L183.8 209.0 L183.6 209.1 L183.0 209.7 L182.6 209.8 L182.2 209.6 L181.7 208.9 L181.0 209.0 L180.7 209.2 L180.7 209.7 L181.4 210.7 L181.4 211.3 L180.1 213.4 L177.9 215.1 L177.1 216.2 L175.9 217.1 L175.0 217.5 L173.8 216.9 L172.8 217.2 L171.7 218.5 L170.4 219.8 L169.3 220.5 L168.8 220.9 L167.9 221.3 L167.6 221.3 L165.8 219.3 L164.8 218.7 L164.0 216.8 L163.0 215.6 L160.5 214.9 L159.8 214.3 L159.1 213.0 L158.2 212.8 L157.1 212.2 L156.4 212.2 L155.8 212.5 L155.1 213.1 L154.9 213.7 L154.7 215.3 L154.3 216.2 L154.2 218.0 L153.8 218.7 L152.5 219.4 L151.9 220.3 L151.9 222.4 L151.3 223.8 L151.5 224.5 L152.3 225.4 L152.9 226.5 L152.9 227.2 L152.4 228.0 L152.3 228.9 L152.8 230.2 L152.7 232.2 L152.9 233.0 L153.6 234.5 L154.0 237.3 L155.1 239.4 L155.6 242.7 L158.0 246.3 L158.0 247.0 L157.8 247.9 L157.8 248.4 L158.4 249.2 L159.9 250.8 L160.5 253.5 L162.6 257.7 L163.1 259.7 L163.6 260.4 L164.4 262.1 L167.0 266.4 L168.4 267.9 L169.2 270.2 L171.3 273.4 L173.4 275.4 L174.3 276.7 L175.8 277.9 L180.0 282.1 L182.2 283.3 L183.8 284.8 L187.0 286.5 L189.8 287.5 L191.5 288.6 L192.6 288.9 L194.3 289.0 L198.5 290.0 L204.1 290.0 L205.4 289.7 L207.4 289.0 L210.2 288.6 L213.3 287.0 L215.6 286.5 L217.7 285.3 L219.7 283.4 L221.5 282.6 L222.1 282.1 L224.9 278.7 L226.6 277.2 L228.2 274.9 L230.1 273.4 L233.0 269.1 L233.6 266.8 L235.0 265.3 L236.8 262.4 L237.1 262.2 L238.3 259.9 L239.0 258.0 L240.9 255.3 L241.7 253.5 L241.8 251.6 L242.1 250.6 L243.9 249.0 L245.7 248.1 L246.1 247.4 L245.9 246.8 L244.4 246.3 L244.2 245.7 L246.0 241.7 L246.3 239.4 L246.9 237.4 L247.7 233.4 L248.5 231.6 L248.5 230.1 L249.3 228.6 L249.1 227.3 L249.1 226.4 L250.8 224.0 L250.8 223.2 L250.4 222.3 L250.7 220.5 L250.1 219.2 L250.3 217.2 L250.7 216.4 L251.5 215.9 L252.4 215.0 L253.4 214.7 L255.0 214.7 L255.9 214.4 L256.3 213.7 L256.8 211.3 L256.8 210.4 L256.5 209.7 L255.7 209.2 L254.7 208.1 L253.9 207.8 L253.2 207.8 L251.9 208.3 L251.6 207.8 L252.8 206.7 L253.0 205.9 L253.6 205.1 L254.2 204.9 L255.3 204.7 L255.7 204.2 L256.1 201.2 L258.1 197.7 L258.0 196.9ZM171.5 250.0 L173.8 250.1 L173.9 251.5 L174.2 251.9 L174.6 251.8 L176.7 249.9 L177.1 250.0 L176.7 250.9 L176.7 251.7 L177.1 252.4 L177.1 253.1 L176.2 253.7 L176.1 254.1 L176.6 255.3 L177.1 256.0 L177.2 258.4 L177.5 258.8 L178.1 260.5 L179.0 262.1 L180.1 262.3 L180.7 262.8 L181.6 264.0 L182.6 264.9 L183.6 265.4 L184.2 266.5 L185.0 267.4 L185.3 268.1 L185.3 268.9 L185.0 269.5 L185.2 270.5 L185.1 270.8 L184.6 271.3 L183.8 271.3 L182.6 270.7 L182.2 270.3 L182.3 269.3 L181.4 268.1 L180.9 266.7 L180.3 266.5 L179.2 265.6 L178.7 265.5 L178.1 265.6 L177.3 266.0 L176.4 265.8 L175.0 264.6 L174.0 263.2 L173.6 261.9 L172.6 260.9 L172.8 259.7 L172.8 258.7 L171.6 257.2 L170.6 256.3 L169.9 254.6 L169.9 253.7 L170.1 252.8 L170.5 252.2 L171.2 251.8 L171.2 250.4ZM215.3 237.4 L215.2 238.5 L214.7 239.6 L214.0 240.2 L212.7 240.2 L211.2 241.0 L209.3 241.2 L207.7 241.6 L205.7 241.5 L203.3 242.8 L199.0 242.7 L197.7 242.4 L196.7 241.9 L195.9 241.7 L192.6 241.6 L191.3 241.4 L190.2 240.8 L188.2 239.2 L187.5 238.3 L187.5 238.1 L187.9 237.9 L188.9 237.8 L190.4 237.9 L191.8 238.5 L192.5 238.5 L193.6 238.1 L195.5 239.2 L196.3 239.2 L198.1 238.4 L200.2 238.8 L201.2 238.8 L202.6 238.3 L203.2 238.3 L204.8 239.2 L206.0 239.2 L207.3 238.5 L209.2 238.5 L211.0 237.6 L213.3 237.5 L214.5 236.7 L214.9 236.8ZM166.2 234.6 L166.3 233.4 L166.9 232.9 L169.6 232.8 L170.9 232.4 L171.7 232.6 L172.3 233.0 L172.8 233.9 L173.0 235.8 L173.2 236.3 L173.7 236.4 L174.6 235.9 L175.6 235.8 L176.4 236.5 L177.9 237.1 L179.1 238.3 L179.4 239.6 L180.4 240.2 L181.4 241.4 L182.6 242.2 L183.1 242.4 L184.6 242.2 L186.1 242.2 L186.7 242.4 L188.1 243.5 L190.4 244.2 L191.4 244.7 L192.6 245.5 L194.5 245.5 L196.3 245.9 L204.6 245.9 L206.6 245.4 L209.2 245.2 L210.6 244.7 L211.9 244.5 L213.5 242.9 L213.8 242.4 L214.4 242.1 L215.7 242.4 L216.5 243.3 L217.0 243.3 L217.6 243.0 L218.4 243.0 L219.1 243.5 L219.6 243.6 L219.9 242.4 L220.3 242.0 L221.1 241.6 L222.3 238.9 L223.5 237.7 L224.4 237.3 L225.6 237.5 L226.4 237.5 L226.8 238.4 L227.5 238.5 L229.0 237.6 L229.9 236.5 L231.0 235.9 L231.4 234.4 L232.8 233.2 L233.7 233.3 L234.9 234.0 L235.4 234.5 L235.7 235.4 L236.4 236.3 L236.6 236.7 L235.0 238.6 L234.6 238.4 L234.6 237.7 L234.8 237.2 L234.7 236.9 L234.3 236.7 L233.6 237.1 L232.6 237.9 L231.9 239.3 L231.9 240.2 L232.5 240.5 L233.1 241.4 L234.5 241.4 L234.8 241.6 L234.6 242.3 L233.4 243.3 L233.0 243.3 L232.2 242.4 L230.7 241.4 L230.0 241.4 L229.7 242.0 L229.5 245.9 L229.7 246.1 L230.3 246.3 L230.8 247.1 L230.7 247.4 L229.9 247.8 L229.9 248.0 L230.1 248.4 L230.9 248.5 L231.1 248.7 L231.1 249.2 L230.7 250.0 L230.0 250.0 L229.2 249.5 L228.2 249.4 L228.0 249.2 L228.0 247.8 L227.1 247.0 L226.7 246.3 L226.3 246.1 L225.6 246.2 L225.1 246.8 L224.6 247.9 L224.5 249.2 L224.1 249.8 L223.5 249.9 L222.6 249.5 L222.3 249.5 L222.1 249.7 L222.3 250.5 L223.1 250.9 L223.9 251.8 L224.3 251.9 L226.0 251.4 L227.4 251.6 L229.1 251.5 L230.3 252.0 L231.7 251.9 L231.9 252.1 L231.9 253.1 L231.2 255.7 L230.9 256.3 L229.9 257.3 L229.7 257.8 L229.6 259.1 L229.8 260.6 L229.6 261.1 L228.2 262.5 L227.1 264.2 L226.1 265.0 L224.8 266.4 L223.5 266.8 L223.2 268.2 L222.5 268.9 L221.7 270.3 L221.1 270.9 L218.3 272.5 L217.4 272.5 L215.6 272.0 L214.6 273.2 L214.2 274.6 L213.7 275.0 L213.3 275.1 L212.8 274.6 L212.5 273.2 L212.6 271.6 L212.3 271.0 L210.9 270.9 L210.1 270.1 L208.9 269.9 L207.5 269.3 L205.7 270.0 L205.3 269.6 L204.4 268.2 L204.5 265.0 L205.4 264.2 L205.5 262.9 L206.1 261.7 L206.6 259.9 L207.4 259.4 L209.8 258.8 L210.4 258.5 L210.9 258.0 L211.0 257.1 L210.8 256.8 L209.4 254.9 L208.4 254.6 L207.6 253.5 L206.1 254.0 L205.7 254.0 L204.7 252.9 L204.2 252.6 L203.7 252.7 L202.8 253.6 L202.4 253.6 L201.0 252.8 L200.3 252.8 L199.8 253.0 L199.2 253.7 L198.3 253.8 L196.9 253.1 L195.7 253.3 L195.3 253.1 L195.2 252.7 L194.8 252.5 L192.9 252.8 L192.0 252.1 L191.0 252.0 L189.5 251.0 L188.9 250.4 L188.4 249.5 L186.5 247.9 L185.0 247.9 L184.3 247.6 L182.6 247.6 L181.8 246.9 L180.6 246.6 L180.2 246.3 L178.7 245.7 L177.7 244.7 L177.0 244.7 L176.0 244.9 L175.6 244.7 L174.8 244.1 L173.4 243.5 L172.8 242.8 L171.9 241.5 L170.7 240.9 L169.5 239.8 L168.8 237.9 L167.3 236.6 L166.2 236.3 L165.9 235.9ZM177.2 227.3 L178.1 226.2 L179.0 225.8 L180.5 225.8 L181.2 225.6 L182.4 224.6 L182.5 223.9 L181.5 222.3 L181.5 221.7 L182.1 221.1 L183.4 220.7 L183.8 221.0 L183.6 222.1 L183.6 222.6 L184.1 223.5 L184.4 224.8 L185.1 225.4 L185.3 225.8 L185.4 226.8 L185.9 227.2 L187.1 227.3 L188.1 227.9 L188.8 228.1 L189.2 228.5 L189.5 229.5 L190.4 230.0 L191.2 230.8 L191.5 230.7 L191.6 230.2 L191.0 229.6 L191.0 228.7 L191.8 228.2 L193.2 228.0 L194.3 228.4 L194.7 228.9 L195.0 229.5 L196.3 230.0 L197.1 231.0 L199.2 232.4 L200.8 232.0 L202.0 232.0 L203.5 231.4 L205.1 231.2 L205.9 231.7 L206.7 231.6 L207.8 231.7 L208.4 232.6 L208.2 233.0 L207.7 233.4 L205.8 233.8 L204.1 233.9 L202.9 234.4 L202.3 234.4 L200.8 233.5 L200.4 233.5 L199.5 234.2 L198.8 234.4 L198.2 234.4 L197.3 233.9 L195.7 234.3 L193.2 233.2 L192.8 232.8 L191.8 232.9 L191.2 232.8 L190.2 231.8 L188.3 230.6 L187.8 230.6 L186.6 231.0 L185.4 230.1 L184.6 230.1 L183.7 230.6 L183.1 230.5 L180.7 229.1 L179.3 229.0 L177.8 228.3 L177.2 227.7ZM190.4 195.3 L189.9 194.7 L189.0 194.7 L188.1 195.3 L186.7 196.7 L186.4 196.7 L182.2 198.9 L180.5 199.5 L179.9 200.0 L178.8 200.2 L177.1 200.3 L175.2 200.9 L173.4 201.1 L173.2 201.3 L174.7 201.6 L177.4 202.6 L179.8 202.4 L181.1 202.7 L183.4 202.1 L184.8 200.7 L185.4 199.6 L186.2 198.8 L186.9 197.2 L187.3 196.8 L188.8 196.7 L189.8 197.1 L190.3 197.0 L190.6 196.5ZM141.8 195.7 L141.8 196.5 L142.3 197.6 L143.7 199.1 L144.3 200.2 L145.4 203.3 L145.8 205.3 L146.3 205.8 L147.0 205.8 L148.7 204.9 L150.0 204.6 L152.0 204.9 L152.6 204.7 L153.4 204.3 L154.3 204.3 L155.1 204.6 L156.0 204.7 L156.7 204.2 L157.0 204.2 L157.1 204.6 L156.4 205.5 L156.4 205.8 L156.8 205.9 L158.5 205.1 L159.2 203.9 L160.3 203.2 L161.9 203.5 L163.9 202.5 L165.3 202.4 L166.4 202.1 L170.0 202.1 L171.5 201.3 L171.5 201.2 L171.0 201.0 L170.0 200.8 L161.9 200.8 L159.4 200.2 L151.9 200.2 L151.7 200.5 L151.9 201.2 L151.9 202.0 L151.5 202.5 L150.8 202.6 L150.1 202.1 L149.8 201.4 L149.8 200.2 L149.6 199.7 L147.6 198.4 L145.9 196.5 L145.3 194.9 L144.7 194.3 L144.2 194.2 L142.9 194.6 L142.4 194.9ZM198.9 176.4 L198.2 177.0 L197.5 178.1 L197.0 179.8 L196.5 180.8 L195.9 183.0 L194.9 185.1 L194.2 186.9 L192.2 189.9 L191.6 191.1 L191.7 191.7 L192.3 192.0 L193.2 192.1 L195.8 191.6 L198.7 191.6 L200.7 192.0 L202.4 192.1 L203.7 192.4 L205.7 192.2 L209.9 193.0 L210.9 192.8 L211.0 192.5 L210.9 191.8 L210.0 190.6 L209.2 188.8 L208.2 187.3 L207.2 184.0 L206.6 183.0 L206.1 180.3 L204.3 177.0 L203.7 176.4 L202.4 176.0 L200.1 176.0ZM145.7 140.8 L144.9 140.8 L144.3 141.4 L143.4 145.9 L142.6 147.5 L142.2 149.1 L142.2 150.2 L142.7 151.8 L142.7 152.9 L142.0 155.1 L142.5 158.0 L142.9 158.9 L143.4 159.5 L144.6 159.8 L145.9 159.8 L146.7 159.4 L147.4 158.6 L148.1 156.7 L148.6 156.4 L149.8 156.3 L150.1 156.2 L150.4 155.6 L150.3 154.4 L149.7 152.3 L148.6 150.9 L148.3 149.4 L148.4 147.4 L146.8 144.4 L146.5 141.4 L146.0 140.9ZM176.8 134.6 L176.5 134.4 L176.0 134.4 L174.6 135.4 L173.8 135.6 L172.0 135.8 L171.3 136.3 L170.3 138.1 L170.1 139.7 L169.6 140.7 L168.4 142.2 L167.6 142.6 L166.9 143.2 L166.9 144.0 L167.2 144.5 L168.7 145.5 L169.5 145.5 L169.9 145.3 L170.6 143.6 L171.6 142.3 L172.2 140.4 L172.9 139.7 L175.0 138.6 L176.3 138.5 L177.0 137.9 L177.3 136.9 L177.3 135.8ZM262.7 148.1 L262.3 147.4 L261.8 147.3 L260.8 148.8 L260.2 148.8 L259.6 148.2 L259.0 146.8 L258.5 146.3 L257.9 146.3 L256.8 147.7 L255.9 147.8 L255.5 147.5 L254.5 145.7 L253.0 145.2 L252.8 144.9 L252.7 144.3 L253.5 142.6 L253.5 141.6 L252.3 139.5 L251.1 135.4 L250.6 134.5 L249.6 133.8 L249.1 133.8 L248.4 134.4 L247.7 134.6 L247.0 133.8 L246.3 132.2 L245.4 130.7 L244.2 130.1 L243.6 130.2 L243.1 130.7 L242.5 132.2 L242.6 133.6 L243.8 137.2 L244.0 138.5 L244.2 141.4 L243.8 144.9 L242.8 146.6 L241.2 147.9 L239.4 150.8 L237.7 152.6 L236.6 153.2 L235.0 153.1 L232.5 153.9 L229.4 153.3 L226.8 152.1 L225.8 151.8 L224.5 151.8 L223.5 151.4 L223.3 151.0 L223.8 150.5 L226.0 149.9 L226.5 149.4 L226.6 148.5 L226.3 147.9 L225.2 146.8 L222.6 145.5 L220.5 145.4 L218.4 145.8 L217.5 145.6 L215.1 144.5 L211.9 144.3 L210.6 144.6 L209.6 145.1 L208.4 145.4 L206.0 145.4 L204.1 145.8 L201.2 145.7 L199.0 144.7 L197.3 144.7 L194.7 143.9 L192.6 143.8 L185.7 145.3 L183.7 145.5 L182.3 146.1 L180.5 145.9 L178.3 145.1 L177.2 145.2 L174.2 146.7 L173.9 147.2 L174.0 147.7 L174.5 148.2 L175.8 149.0 L177.1 150.4 L178.1 150.7 L179.7 150.8 L180.5 151.0 L181.4 151.8 L181.5 152.3 L181.3 152.6 L180.1 152.9 L178.1 152.9 L175.5 152.4 L173.4 152.9 L170.0 152.9 L168.7 153.2 L166.6 154.3 L164.8 154.5 L163.8 154.1 L163.1 153.4 L163.3 152.9 L164.6 152.7 L165.1 152.2 L165.1 151.2 L164.5 150.7 L163.8 150.7 L162.7 151.4 L162.3 151.4 L160.9 150.8 L159.0 150.8 L158.3 151.2 L157.8 152.5 L157.5 152.7 L157.0 152.6 L156.2 151.9 L154.7 149.3 L153.9 145.8 L153.4 144.4 L152.7 141.4 L152.0 140.4 L151.0 140.3 L150.4 141.1 L150.5 144.1 L150.2 145.5 L149.7 146.8 L149.6 147.8 L150.2 148.8 L151.2 149.6 L151.8 150.5 L152.5 152.2 L152.7 154.3 L152.9 155.6 L152.5 159.4 L152.3 160.1 L151.6 160.7 L149.3 160.6 L148.8 160.9 L148.2 161.5 L148.0 161.9 L148.0 162.7 L148.6 163.9 L148.7 164.4 L148.4 164.6 L147.9 164.5 L146.8 164.6 L146.5 165.0 L146.5 166.0 L146.2 166.4 L145.3 167.1 L144.0 167.8 L142.8 169.0 L141.6 171.1 L141.1 172.7 L140.7 174.6 L140.7 175.4 L141.0 176.1 L141.4 176.6 L141.9 176.7 L142.1 176.5 L142.7 174.3 L143.9 171.1 L146.7 168.2 L152.1 165.5 L156.3 163.9 L165.8 161.5 L169.1 161.4 L172.8 160.4 L175.0 160.3 L178.3 159.4 L180.3 159.2 L181.9 158.8 L184.7 158.8 L187.2 158.2 L196.0 158.2 L197.3 158.0 L198.7 157.4 L199.5 157.4 L200.2 157.6 L202.3 157.6 L204.4 158.2 L217.5 158.2 L219.5 158.7 L221.3 158.8 L223.7 159.3 L227.7 159.3 L232.3 160.4 L235.2 161.5 L238.7 162.1 L240.7 162.8 L245.1 163.9 L246.1 164.4 L249.4 165.5 L251.5 166.6 L253.2 167.2 L256.1 169.5 L257.1 170.9 L257.5 172.1 L258.6 176.4 L258.7 177.7 L258.9 178.1 L259.2 178.2 L259.7 177.7 L260.2 176.6 L261.1 173.1 L261.2 162.7 L261.5 161.3 L262.4 160.0 L262.2 159.4 L261.0 158.4 L260.8 157.6 L261.2 157.0 L262.3 156.7 L262.6 156.1 L262.6 155.1 L262.4 154.4 L262.0 154.3 L261.5 154.7 L261.0 154.6 L260.7 152.7 L261.0 151.7 L261.6 151.2 L262.3 150.9 L262.6 150.4 L262.8 149.8ZM248.7 140.9 L249.2 141.0 L249.6 141.5 L249.6 143.1 L250.2 145.5 L250.4 145.9 L251.2 146.3 L251.8 147.0 L251.8 148.8 L251.9 149.2 L253.6 150.8 L254.3 151.0 L254.9 151.6 L255.1 152.1 L255.1 152.9 L254.5 154.8 L253.3 157.0 L253.3 157.8 L253.6 159.1 L253.6 159.9 L253.4 160.5 L252.7 161.1 L252.0 161.1 L251.4 160.4 L251.0 159.6 L250.8 157.6 L250.6 157.0 L250.0 156.4 L249.6 156.3 L248.5 156.4 L247.8 157.2 L247.5 157.9 L247.7 160.4 L247.7 161.1 L247.5 161.3 L247.2 161.3 L245.4 159.4 L244.8 158.3 L244.6 157.5 L244.5 154.7 L244.6 154.0 L245.3 152.7 L245.9 150.7 L246.4 149.7 L246.7 148.4 L246.8 146.5 L248.0 143.9 L248.3 142.8 L248.4 141.5ZM254.5 128.5 L254.0 129.0 L253.9 130.0 L254.5 131.3 L255.2 134.0 L255.3 134.8 L255.0 136.0 L255.1 136.7 L255.3 137.0 L256.5 137.6 L257.3 138.2 L259.2 141.5 L260.0 143.9 L260.3 144.5 L260.8 144.9 L261.5 144.9 L262.0 144.2 L261.6 141.5 L260.8 139.5 L259.8 138.5 L259.3 135.3 L258.8 134.6 L258.2 133.0 L256.3 129.1 L255.5 128.5ZM222.8 109.3 L222.9 109.7 L223.4 110.5 L224.6 111.6 L225.0 111.8 L226.5 111.9 L227.2 111.7 L228.0 111.2 L228.7 111.1 L230.5 112.3 L231.1 112.3 L231.7 112.1 L232.5 110.7 L233.9 110.0 L234.0 109.8 L234.0 108.9 L233.3 108.1 L232.3 107.5 L231.3 107.2 L229.1 107.6 L226.3 107.0 L225.2 107.1 L223.5 108.0 L222.9 108.8ZM209.4 100.0 L209.6 100.8 L210.7 101.5 L211.0 102.1 L210.9 103.0 L209.8 105.1 L209.6 106.4 L210.0 107.8 L211.2 109.4 L211.7 109.4 L212.1 108.8 L212.7 108.3 L213.6 108.4 L214.5 108.3 L216.0 106.9 L218.2 106.9 L219.0 106.7 L220.1 106.7 L221.3 107.0 L222.5 107.1 L223.5 106.8 L224.6 106.3 L225.4 105.3 L225.4 104.8 L224.9 104.3 L223.1 103.7 L222.1 102.6 L220.0 102.1 L218.4 101.2 L218.0 101.2 L216.8 101.8 L216.4 101.8 L216.0 101.6 L215.1 100.6 L213.5 99.8 L210.0 99.5 L209.6 99.6Z" fill="url(#ht)" fill-rule="evenodd"/><path d="M185.2 256.0 L185.2 256.3 L186.1 257.1 L186.1 257.8 L186.4 258.8 L187.1 259.5 L188.9 260.1 L189.5 260.9 L189.9 261.2 L191.2 261.2 L192.3 261.6 L194.3 261.5 L195.7 261.9 L197.1 261.8 L198.5 262.0 L199.5 262.3 L200.3 263.4 L201.1 263.5 L201.6 263.2 L201.8 262.4 L202.3 261.6 L202.3 259.7 L202.9 258.7 L202.8 258.2 L202.4 258.1 L200.8 258.4 L198.1 257.6 L196.9 257.0 L194.7 257.3 L192.0 256.4 L190.0 256.3 L189.0 255.7 L188.5 255.7 L187.1 256.2 L186.6 256.2 L186.2 255.6 L185.9 255.4ZM186.8 219.5 L187.0 220.2 L188.3 221.7 L188.7 223.9 L190.2 225.2 L192.5 225.8 L194.2 227.3 L196.0 227.3 L197.3 228.0 L198.5 229.3 L199.8 230.5 L200.6 230.9 L201.2 230.9 L203.0 230.0 L203.9 228.5 L204.5 228.0 L205.4 227.7 L206.9 227.7 L208.6 226.7 L209.4 225.7 L211.4 225.1 L212.5 223.5 L212.7 222.1 L213.6 220.1 L213.7 219.0 L213.2 218.3 L212.1 218.2 L211.5 218.4 L210.2 219.3 L207.9 219.4 L206.9 220.0 L205.8 221.0 L205.2 221.1 L204.0 221.1 L202.7 221.5 L202.0 221.5 L200.8 221.1 L200.0 222.0 L199.7 222.1 L198.7 221.9 L198.1 220.9 L197.7 220.5 L196.5 220.5 L196.1 220.3 L195.8 219.9 L194.7 219.1 L194.5 218.7 L194.5 217.8 L194.3 217.4 L192.3 216.9 L191.2 217.2 L190.0 218.2 L189.2 218.2 L188.7 218.0 L188.0 218.0 L187.0 218.9ZM157.4 216.8 L156.2 217.8 L156.2 218.7 L156.6 219.3 L157.8 220.1 L157.9 220.7 L157.5 221.5 L156.2 222.0 L155.1 223.4 L155.2 225.4 L155.0 227.3 L155.5 228.6 L154.5 229.8 L154.5 230.3 L154.8 231.4 L154.8 232.0 L154.5 232.8 L154.5 233.6 L155.3 235.5 L155.4 237.6 L156.3 239.9 L156.7 242.7 L157.8 244.9 L158.8 245.9 L159.0 246.8 L158.9 248.4 L160.4 250.2 L161.0 252.7 L161.5 253.4 L162.7 256.4 L163.7 257.9 L164.2 259.9 L165.9 263.3 L166.4 264.2 L167.9 265.8 L168.9 267.3 L170.2 270.3 L171.8 272.8 L180.0 281.0 L182.2 282.2 L184.3 284.2 L185.4 284.9 L187.1 285.4 L191.3 287.5 L194.1 287.9 L195.6 288.6 L196.9 288.9 L205.6 288.8 L207.9 287.9 L210.7 287.5 L213.9 285.9 L215.9 285.4 L217.7 284.2 L218.7 282.8 L222.0 281.0 L223.3 279.2 L226.4 276.1 L227.2 274.8 L229.6 272.9 L231.9 269.1 L232.5 266.8 L234.5 264.8 L237.2 260.7 L237.8 259.4 L238.4 257.2 L239.3 256.2 L239.9 255.1 L240.5 253.5 L241.1 250.8 L242.6 249.1 L242.7 248.7 L242.6 246.3 L242.8 245.7 L244.2 244.0 L244.8 242.7 L245.0 241.4 L245.2 239.4 L246.1 237.1 L246.1 235.3 L246.5 233.4 L246.4 231.8 L247.0 230.3 L246.7 228.5 L248.1 225.8 L249.5 224.0 L249.5 223.4 L248.8 222.0 L248.8 221.5 L249.2 220.7 L249.1 219.9 L248.4 219.3 L247.1 219.1 L246.7 218.6 L245.9 214.1 L245.6 213.6 L245.4 213.6 L244.6 214.4 L242.8 214.6 L239.6 216.1 L238.9 217.6 L237.8 219.0 L236.1 220.5 L234.9 221.1 L234.0 221.9 L233.3 221.9 L232.1 221.0 L231.7 220.9 L229.9 220.9 L229.3 220.7 L228.3 220.0 L226.8 218.3 L225.8 217.7 L223.9 217.1 L223.1 216.4 L221.9 215.9 L221.1 215.0 L218.8 213.4 L217.8 213.0 L217.1 213.0 L216.0 213.7 L215.7 214.3 L215.7 215.0 L215.9 215.5 L217.9 217.2 L218.2 218.2 L218.6 218.8 L219.9 219.4 L221.0 220.5 L221.2 221.0 L221.2 222.8 L221.8 224.6 L223.1 225.3 L225.0 227.1 L225.4 227.7 L225.5 228.6 L224.9 229.1 L223.0 229.7 L222.5 230.2 L222.1 231.4 L220.3 232.7 L219.0 232.8 L217.8 232.6 L216.4 233.0 L215.5 233.5 L215.1 234.4 L215.1 235.3 L215.4 236.0 L216.3 237.3 L216.4 238.1 L216.4 238.5 L215.2 239.9 L215.1 240.6 L215.3 241.0 L215.8 241.2 L218.0 241.5 L219.4 241.2 L221.1 239.5 L221.7 238.3 L222.7 237.3 L223.3 236.2 L224.7 234.9 L227.0 234.4 L227.4 234.1 L227.6 233.7 L228.0 232.3 L228.3 231.8 L228.7 231.7 L229.9 231.8 L232.3 231.2 L233.3 230.1 L233.5 230.1 L234.1 231.0 L235.4 231.7 L236.7 233.0 L237.3 234.0 L237.9 237.0 L237.8 237.5 L236.8 238.8 L236.8 240.2 L236.6 241.3 L236.8 242.4 L236.3 243.3 L235.5 244.2 L234.6 246.3 L234.8 247.7 L234.8 248.7 L233.6 251.0 L233.0 254.0 L232.3 255.5 L232.1 257.4 L231.9 257.8 L231.5 258.1 L231.1 258.8 L231.0 260.5 L230.3 262.7 L228.8 263.6 L228.2 264.2 L227.5 266.4 L226.3 267.6 L225.5 267.9 L224.9 268.3 L224.4 269.7 L222.1 272.2 L221.1 273.9 L220.0 275.1 L219.1 275.7 L218.4 275.8 L216.7 275.2 L216.0 275.2 L214.9 275.9 L213.6 277.1 L211.7 277.5 L210.0 278.5 L209.2 279.5 L208.8 279.6 L206.9 279.5 L206.2 279.7 L205.3 279.5 L204.1 278.3 L203.3 276.9 L202.7 276.5 L201.3 275.9 L200.2 275.9 L199.2 276.3 L197.1 278.9 L196.0 279.3 L194.7 278.5 L194.3 278.6 L193.4 279.1 L193.0 279.1 L192.6 278.8 L192.0 277.6 L191.1 277.4 L190.4 276.9 L189.1 276.6 L188.1 275.9 L186.3 275.7 L185.6 275.3 L184.0 275.3 L182.9 274.3 L181.9 274.3 L181.1 274.0 L180.3 273.3 L179.7 271.6 L178.9 271.0 L178.2 270.0 L177.2 269.1 L176.0 267.2 L174.4 266.0 L173.7 264.1 L171.5 262.2 L171.0 259.8 L170.6 258.7 L169.5 257.8 L169.1 256.9 L169.0 255.1 L168.1 252.3 L168.0 250.5 L167.4 249.2 L167.1 248.0 L167.0 244.1 L166.7 243.2 L166.0 242.2 L165.6 241.0 L165.4 240.6 L165.2 238.7 L164.6 237.5 L164.0 235.3 L163.7 232.4 L164.5 230.9 L164.5 230.1 L164.0 228.7 L164.0 228.1 L164.3 227.6 L166.6 225.0 L166.8 224.8 L167.3 224.9 L168.7 226.7 L168.7 227.1 L168.0 227.9 L168.1 228.7 L168.6 229.3 L170.9 231.6 L171.3 231.7 L173.7 231.6 L174.4 232.3 L175.0 233.7 L175.4 234.2 L177.4 235.4 L179.7 237.8 L180.9 239.5 L182.6 241.1 L183.6 241.4 L185.4 241.3 L187.2 241.7 L189.3 242.6 L190.5 243.5 L191.9 244.1 L192.6 244.5 L193.6 244.8 L195.4 244.9 L197.4 245.3 L199.1 245.3 L200.3 244.9 L201.1 244.9 L203.0 245.3 L204.0 245.3 L206.1 244.9 L208.1 244.7 L209.8 243.9 L211.6 242.5 L212.4 242.2 L212.5 241.9 L212.1 241.8 L210.8 242.2 L209.4 242.2 L208.0 242.4 L205.7 242.4 L204.0 243.4 L203.2 243.7 L201.5 243.4 L198.8 243.7 L195.9 242.4 L191.2 242.2 L190.3 241.9 L188.7 240.4 L186.7 239.7 L185.4 238.7 L185.1 238.3 L185.2 237.5 L186.3 236.7 L187.1 236.6 L187.9 236.9 L190.0 236.9 L191.5 237.5 L192.1 237.5 L193.0 237.2 L193.7 237.2 L195.5 238.1 L196.7 238.1 L198.1 237.5 L199.0 237.5 L200.3 238.1 L201.1 238.0 L202.0 237.5 L203.3 237.5 L204.7 238.3 L205.7 238.4 L207.9 237.1 L210.3 237.1 L212.4 236.1 L212.9 235.4 L212.9 234.5 L212.0 234.1 L210.4 234.0 L209.1 234.5 L206.2 235.2 L204.1 235.4 L202.7 235.3 L201.2 235.7 L199.1 235.3 L196.7 235.5 L193.3 234.6 L191.4 234.0 L189.5 234.0 L188.0 233.7 L184.2 232.2 L182.0 232.4 L180.6 232.0 L179.0 232.2 L177.3 231.1 L175.2 229.3 L175.1 228.8 L175.4 228.0 L176.0 227.1 L177.3 225.7 L179.2 224.4 L179.5 224.0 L179.2 222.2 L180.3 220.7 L182.1 219.4 L183.6 218.6 L183.7 217.4 L184.8 215.8 L185.2 215.6 L186.2 215.5 L186.6 215.2 L186.6 213.8 L186.5 213.5 L186.0 213.1 L184.8 212.9 L183.9 212.9 L181.8 214.4 L180.4 215.0 L178.4 217.6 L177.7 217.8 L176.6 217.8 L175.6 218.4 L174.5 219.7 L173.4 220.4 L171.5 222.6 L170.9 223.0 L170.0 223.2 L169.3 223.1 L167.1 223.2 L165.7 222.1 L164.0 222.2 L163.3 221.9 L162.0 220.9 L161.4 219.8 L158.6 217.1 L158.0 216.7ZM198.9 176.4 L198.2 177.0 L197.5 178.1 L197.0 179.8 L196.5 180.8 L195.9 183.0 L194.9 185.1 L194.2 186.9 L192.2 189.8 L191.6 191.2 L191.8 191.8 L192.2 191.9 L193.0 191.8 L196.2 191.0 L196.8 190.6 L197.0 189.3 L197.5 188.6 L198.8 187.3 L200.3 186.8 L202.4 186.7 L203.8 187.1 L205.0 188.3 L205.6 189.3 L205.7 190.6 L206.7 191.8 L209.4 192.6 L210.2 192.5 L210.6 192.3 L210.7 191.6 L210.0 190.6 L209.2 188.8 L208.2 187.3 L207.2 184.0 L206.6 183.0 L206.1 180.3 L204.3 177.0 L203.7 176.4 L202.4 176.0 L200.1 176.0ZM257.3 148.8 L256.9 149.0 L256.2 149.7 L255.9 150.9 L255.9 153.8 L255.3 156.3 L255.2 158.9 L253.4 162.8 L252.8 163.3 L252.3 163.1 L250.2 161.1 L249.7 160.0 L249.7 158.6 L249.5 158.1 L249.3 158.0 L248.8 158.0 L248.5 158.7 L249.0 160.2 L249.1 161.5 L249.8 163.2 L249.7 164.1 L249.1 164.8 L249.3 165.2 L250.3 166.0 L253.2 167.2 L254.2 168.1 L255.3 168.8 L256.6 170.1 L257.2 171.1 L257.7 172.7 L258.1 175.0 L258.7 176.5 L258.8 177.6 L259.0 177.9 L259.2 177.9 L260.0 175.2 L260.1 171.2 L260.6 167.9 L260.6 165.4 L260.2 163.4 L260.2 162.3 L260.5 160.5 L260.1 158.6 L260.1 151.4 L259.8 150.2 L259.2 149.5 L258.5 149.0ZM145.5 143.3 L145.2 143.3 L144.9 143.6 L144.7 144.2 L144.5 146.4 L143.5 148.4 L143.1 149.8 L143.5 152.0 L143.5 153.3 L143.1 155.1 L143.2 155.9 L143.8 157.8 L144.5 158.2 L145.8 158.0 L146.5 157.4 L147.1 155.1 L147.3 153.1 L147.7 151.5 L147.0 146.9 L145.9 143.6ZM151.1 143.0 L151.1 145.1 L151.2 146.0 L151.9 148.7 L152.9 150.6 L153.7 154.7 L153.7 158.1 L153.5 159.4 L152.9 161.1 L151.8 162.3 L151.5 162.9 L151.9 164.9 L152.3 165.2 L153.3 165.1 L156.3 163.9 L165.8 161.5 L169.1 161.4 L172.4 160.5 L175.0 160.3 L178.7 159.4 L180.3 159.2 L182.4 158.8 L184.7 158.8 L187.2 158.2 L195.9 158.2 L197.0 158.0 L197.5 157.4 L197.4 157.0 L196.7 156.4 L194.5 155.9 L192.6 155.0 L185.8 153.5 L182.4 153.5 L180.3 153.9 L176.2 153.5 L174.3 153.5 L171.8 154.0 L169.2 154.1 L166.0 155.4 L165.4 155.8 L164.6 155.9 L163.3 155.3 L162.0 154.0 L160.6 151.7 L159.7 151.6 L159.4 151.8 L159.2 152.3 L159.2 153.5 L161.1 157.7 L161.1 158.6 L160.9 159.0 L160.2 159.3 L159.6 159.0 L158.9 158.4 L158.2 156.6 L157.6 155.4 L157.3 155.2 L156.0 152.9 L155.1 151.8 L153.9 149.8 L153.2 147.4 L153.0 145.3 L152.2 142.6 L152.0 142.4 L151.5 142.4ZM247.9 164.5 L247.9 164.3 L246.5 162.6 L245.8 161.5 L244.8 160.4 L243.7 158.1 L243.7 157.2 L243.9 156.3 L243.7 155.1 L243.8 153.8 L244.6 152.0 L244.9 150.6 L245.5 148.9 L245.9 146.9 L246.4 145.5 L246.9 144.7 L247.2 143.5 L247.2 137.5 L247.1 136.7 L245.9 133.0 L245.2 131.9 L244.4 131.3 L244.0 131.3 L243.7 131.7 L243.6 132.7 L244.4 135.6 L245.1 139.1 L245.1 143.6 L244.8 145.1 L243.1 147.5 L241.6 149.0 L239.5 151.8 L237.6 153.7 L236.6 154.3 L234.4 154.3 L233.0 154.7 L232.1 154.7 L230.7 154.1 L228.3 153.9 L226.0 153.0 L222.7 152.9 L221.8 152.7 L220.5 151.4 L220.4 151.1 L220.5 150.6 L221.5 149.9 L224.2 149.3 L224.8 148.8 L224.8 147.9 L224.3 147.3 L222.6 146.6 L217.0 146.4 L214.7 145.3 L211.9 145.4 L209.4 145.9 L207.6 145.9 L205.1 146.5 L201.2 146.5 L200.1 146.2 L199.2 145.7 L198.6 145.5 L196.4 145.3 L194.1 144.6 L192.7 144.4 L187.1 145.8 L184.8 146.1 L182.5 146.9 L181.0 146.9 L178.5 146.1 L177.3 146.1 L176.0 146.7 L175.6 147.3 L175.8 147.8 L177.3 149.2 L177.9 149.5 L180.0 149.8 L181.3 150.4 L182.4 150.7 L189.0 150.7 L190.4 151.1 L192.0 152.6 L194.2 153.2 L195.9 154.1 L197.6 154.7 L200.6 155.4 L201.6 155.3 L203.4 154.7 L207.2 152.5 L209.8 152.3 L214.8 150.8 L218.2 150.8 L218.5 151.1 L218.3 151.4 L215.7 152.3 L213.1 152.2 L210.1 153.2 L207.8 154.7 L204.2 156.5 L203.5 157.1 L203.5 157.8 L204.0 158.1 L204.7 158.2 L217.5 158.2 L219.5 158.7 L220.4 158.7 L221.0 158.5 L221.5 158.0 L222.1 157.8 L222.6 158.0 L223.8 158.9 L224.6 159.2 L228.5 159.4 L233.3 160.6 L234.3 161.2 L238.7 162.1 L240.7 162.8 L244.2 163.6 L246.3 164.4Z" fill="#171717" fill-rule="evenodd"/></g><path d="M143.6 176.3 L143.5 180.0 L144.1 182.8 L144.1 186.5 L145.1 190.7 L146.3 193.0 L146.7 194.5 L147.2 195.4 L148.1 196.6 L149.2 197.7 L150.3 198.2 L154.5 199.1 L160.4 199.1 L163.1 199.6 L173.8 199.6 L176.0 199.2 L178.0 199.0 L178.9 198.8 L179.7 198.3 L182.4 197.1 L186.1 194.9 L188.2 193.2 L189.5 191.0 L191.0 189.1 L191.1 188.7 L193.0 185.8 L193.8 183.9 L194.7 182.1 L195.4 179.6 L196.5 176.9 L197.0 176.0 L197.7 175.4 L198.8 175.0 L203.8 175.0 L204.9 175.4 L205.5 176.0 L207.2 179.1 L207.8 181.9 L208.6 183.9 L209.4 186.4 L210.3 187.7 L211.1 189.5 L213.2 192.4 L214.3 193.4 L215.4 194.1 L217.5 196.1 L219.1 197.1 L220.8 197.7 L227.6 199.1 L233.5 199.1 L235.7 199.6 L237.8 199.6 L240.5 199.1 L244.8 199.1 L247.0 198.6 L249.6 198.5 L251.0 198.2 L252.1 197.6 L253.2 196.5 L254.4 194.5 L256.1 190.1 L256.8 186.5 L256.9 182.8 L257.4 180.0 L257.3 177.4 L256.6 173.8 L256.0 172.1 L254.9 170.5 L252.1 168.4 L248.5 166.7 L246.0 165.9 L244.2 165.1 L239.6 163.9 L238.2 163.4 L234.7 162.7 L233.1 162.3 L232.1 161.8 L227.0 160.5 L222.8 160.4 L216.3 159.4 L203.5 159.4 L200.7 158.8 L199.2 158.9 L196.9 159.4 L188.4 159.4 L185.7 159.9 L183.0 160.0 L181.4 160.4 L178.8 160.7 L176.0 161.5 L173.9 161.6 L170.1 162.5 L166.9 162.7 L157.4 165.0 L153.0 166.7 L147.7 169.5 L145.0 172.2 L144.5 173.2Z" fill="url(#vis-g)"/><g clip-path="url(#vis-c)" fill="#FFFFFF" opacity=".85"><path d="M176.0 137.0 l14 0 l-22 40 l-14 0z"/><path d="M196.0 137.0 l6 0 l-22 40 l-6 0z"/></g><path d="M143.6 176.3 L143.5 180.0 L144.1 182.8 L144.1 186.5 L145.1 190.7 L146.3 193.0 L146.7 194.5 L147.2 195.4 L148.1 196.6 L149.2 197.7 L150.3 198.2 L154.5 199.1 L160.4 199.1 L163.1 199.6 L173.8 199.6 L176.0 199.2 L178.0 199.0 L178.9 198.8 L179.7 198.3 L182.4 197.1 L186.1 194.9 L188.2 193.2 L189.5 191.0 L191.0 189.1 L191.1 188.7 L193.0 185.8 L193.8 183.9 L194.7 182.1 L195.4 179.6 L196.5 176.9 L197.0 176.0 L197.7 175.4 L198.8 175.0 L203.8 175.0 L204.9 175.4 L205.5 176.0 L207.2 179.1 L207.8 181.9 L208.6 183.9 L209.4 186.4 L210.3 187.7 L211.1 189.5 L213.2 192.4 L214.3 193.4 L215.4 194.1 L217.5 196.1 L219.1 197.1 L220.8 197.7 L227.6 199.1 L233.5 199.1 L235.7 199.6 L237.8 199.6 L240.5 199.1 L244.8 199.1 L247.0 198.6 L249.6 198.5 L251.0 198.2 L252.1 197.6 L253.2 196.5 L254.4 194.5 L256.1 190.1 L256.8 186.5 L256.9 182.8 L257.4 180.0 L257.3 177.4 L256.6 173.8 L256.0 172.1 L254.9 170.5 L252.1 168.4 L248.5 166.7 L246.0 165.9 L244.2 165.1 L239.6 163.9 L238.2 163.4 L234.7 162.7 L233.1 162.3 L232.1 161.8 L227.0 160.5 L222.8 160.4 L216.3 159.4 L203.5 159.4 L200.7 158.8 L199.2 158.9 L196.9 159.4 L188.4 159.4 L185.7 159.9 L183.0 160.0 L181.4 160.4 L178.8 160.7 L176.0 161.5 L173.9 161.6 L170.1 162.5 L166.9 162.7 L157.4 165.0 L153.0 166.7 L147.7 169.5 L145.0 172.2 L144.5 173.2Z" fill="none" stroke="#171717" stroke-width="2.6" stroke-linejoin="round"/><path d="M190.0 97.0 L189.3 97.7 L176.7 101.1 L168.5 104.3 L161.7 108.2 L158.0 110.8 L156.6 112.2 L153.7 114.5 L150.8 117.4 L147.1 122.1 L145.5 124.2 L142.2 129.6 L140.1 133.9 L138.6 137.7 L137.9 140.4 L137.2 143.9 L136.7 145.0 L136.2 145.5 L136.0 145.5 L136.0 167.8 L136.2 167.8 L136.7 168.3 L137.2 169.4 L137.9 173.1 L139.0 176.1 L140.0 177.8 L142.0 180.2 L142.6 181.2 L143.2 182.8 L143.5 184.3 L143.8 187.9 L143.7 189.2 L143.1 190.5 L141.8 192.1 L140.6 194.0 L140.4 195.2 L140.4 196.7 L140.8 198.3 L142.6 200.8 L143.1 201.8 L144.0 204.8 L144.0 205.8 L143.3 209.0 L143.5 213.9 L144.3 218.8 L145.6 228.9 L145.7 231.2 L146.2 234.4 L146.3 236.6 L147.7 245.8 L147.6 247.7 L147.0 251.2 L145.8 255.1 L143.9 260.7 L142.8 264.8 L142.6 266.9 L142.8 268.2 L143.3 269.7 L144.9 272.4 L146.5 274.4 L150.4 278.3 L156.3 282.0 L161.4 285.0 L163.7 286.8 L166.8 288.8 L179.9 298.8 L185.2 302.0 L187.2 302.7 L190.0 304.1 L193.1 305.4 L196.0 306.8 L200.6 308.6 L203.2 309.7 L203.9 310.4 L204.0 310.9 L206.9 310.9 L207.1 310.2 L207.8 309.6 L211.9 307.4 L214.9 305.4 L218.9 303.1 L222.3 300.6 L225.4 298.7 L226.8 297.6 L229.0 295.6 L231.2 293.9 L243.0 278.9 L246.8 273.4 L250.1 268.1 L251.2 266.0 L251.7 264.4 L252.0 262.9 L252.0 258.0 L251.0 249.9 L251.0 245.5 L253.4 234.4 L253.9 232.6 L254.5 229.6 L255.0 227.8 L258.2 211.7 L258.5 208.1 L258.2 206.2 L257.6 204.1 L257.7 202.1 L258.3 200.7 L259.8 198.8 L260.3 197.5 L260.5 196.5 L260.5 195.3 L260.2 194.1 L259.3 192.5 L257.2 189.7 L256.9 188.5 L256.9 186.9 L257.3 184.5 L257.9 182.9 L260.3 180.5 L261.4 178.3 L262.4 174.4 L263.7 167.8 L264.3 166.2 L264.9 165.9 L264.9 146.7 L264.7 146.5 L264.4 146.0 L263.6 143.4 L262.5 138.9 L259.8 131.7 L256.5 126.0 L253.7 122.1 L251.2 119.0 L244.5 112.3 L241.3 109.8 L238.3 107.6 L234.6 105.4 L231.3 103.8 L222.5 100.5 L218.8 99.4 L215.4 98.7 L212.8 97.8 L211.2 97.5 L210.6 97.2 L210.5 97.0Z" fill="none" stroke="#171717" stroke-width="3.2" stroke-linejoin="round"/></g>
+            </svg>
+            </div>
+          </div>
+          <footer class="cl-foot cl-foot--min"><p class="cl-copy-l">&copy; 2026 TNT Group / All rights reserved.</p><nav class="cl-links" aria-label="More pages"><a href="/linkedin-ghostwriting/">LinkedIn ghostwriting</a><a href="/x-ghostwriting/">X ghostwriting</a><a href="/results/">Client results</a></nav></footer>
+        </div>
+      </section>
+    </div>
+
+    <!-- APPLY QUESTIONNAIRE: opens from every "Apply" button, then sends the answers to Calendly -->
+    <dialog id="apply" class="apply" aria-labelledby="ap-title-1">
+      <form class="ap" id="ap-form" novalidate>
+        <div class="ap-head">
+          <span class="ap-kicker" id="ap-kicker">Step <b id="ap-step">1</b> of 3</span>
+          <button type="button" class="ap-x" id="ap-close" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </div>
+        <div class="ap-bar" aria-hidden="true"><i id="ap-bar"></i></div>
+
+        <section class="ap-pane" data-step="1">
+          <h2 class="ap-h" id="ap-title-1">Let&rsquo;s see if we&rsquo;re a fit.</h2>
+          <p class="ap-lede">Three quick questions, then you pick a time for your call.</p>
+          <div class="ap-field">
+            <label for="ap-name">Full name</label>
+            <input id="ap-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
+            <p class="ap-err" id="ap-name-err" hidden>Please enter your full name.</p>
+          </div>
+          <div class="ap-field">
+            <label for="ap-li">LinkedIn profile</label>
+            <input id="ap-li" name="linkedin" type="url" inputmode="url" autocomplete="url" placeholder="linkedin.com/in/yourname" required>
+            <p class="ap-err" id="ap-li-err" hidden>Please paste your LinkedIn profile link.</p>
+          </div>
+          <p class="ap-legal">We only use your answers to prepare your call.</p>
+        </section>
+
+        <section class="ap-pane" data-step="2" hidden>
+          <h2 class="ap-h">What&rsquo;s your monthly revenue?</h2>
+          <p class="ap-lede">In USD. It helps us shape the plan we bring to your call.</p>
+          <fieldset class="ap-opts" aria-label="Monthly revenue in USD">
+            <label class="ap-opt"><input type="radio" name="revenue" value="$0-20K/mo"><span><b>$0-20K</b>per month</span></label>
+            <label class="ap-opt"><input type="radio" name="revenue" value="$20K-150K/mo"><span><b>$20K-150K</b>per month</span></label>
+            <label class="ap-opt"><input type="radio" name="revenue" value="$150K-500K/mo"><span><b>$150K-500K</b>per month</span></label>
+            <label class="ap-opt"><input type="radio" name="revenue" value="$500K+/mo"><span><b>$500K+</b>per month</span></label>
+          </fieldset>
+          <p class="ap-err" id="ap-revenue-err" hidden>Please pick one.</p>
+        </section>
+
+        <section class="ap-pane" data-step="3" hidden>
+          <h2 class="ap-h">When do you want to start?</h2>
+          <p class="ap-lede">No commitment. Your first 30 days are risk-free.</p>
+          <fieldset class="ap-opts" aria-label="When you want to start">
+            <label class="ap-opt"><input type="radio" name="start" value="ASAP"><span><b>ASAP</b>this week</span></label>
+            <label class="ap-opt"><input type="radio" name="start" value="In 2 weeks"><span><b>In 2 weeks</b>after a short prep</span></label>
+            <label class="ap-opt"><input type="radio" name="start" value="Next month"><span><b>Next month</b>plan it in</span></label>
+            <label class="ap-opt"><input type="radio" name="start" value="Not sure yet"><span><b>Not sure yet</b>just exploring</span></label>
+          </fieldset>
+          <p class="ap-err" id="ap-start-err" hidden>Please pick one.</p>
+        </section>
+
+        <section class="ap-pane ap-done" data-step="4" hidden>
+          <h2 class="ap-h">You&rsquo;re in. Pick a time.</h2>
+          <p class="ap-lede">Your calendar opened in a new tab. Your answers are already filled in, so it takes about 30 seconds.</p>
+          <a class="ap-next ap-cal" id="ap-cal" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Open the calendar<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+        </section>
+
+        <div class="ap-foot" id="ap-foot">
+          <button type="button" class="ap-back" id="ap-back" hidden>&larr; Back</button>
+          <button type="submit" class="ap-next" id="ap-next"><span id="ap-next-lbl">Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+        </div>
+        <p class="ap-note">Not 100% satisfied in the first 30 days? You pay $0.</p>
+      </form>
+    </dialog>
+
+    <!-- DM lightbox: click a screenshot to see it full size -->
+    <dialog id="dm-view" class="dm-view" aria-label="Screenshot"><button type="button" class="dm-view-x" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img id="dm-view-img" alt=""></dialog>
+
+    
+
+    <div id="mobilebar" aria-label="Quick actions">
+      <a class="btn btn--primary" data-cta="sticky-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply Here</a>
+    </div>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* preview only: draw a guilloche rosette in place of the original hand-made paths */
+        var ros = document.getElementById("rosette");
+        if (ros) {
+          var out = "";
+          for (var k = 0; k < 16; k++) {
+            var R = 200 + k * 22, a = 10 + k * 1.6, d = "";
+            for (var i = 0; i <= 720; i++) {
+              var t = (i / 720) * Math.PI * 2;
+              var r = R + a * Math.sin(36 * t + k * 0.35) + a * 0.5 * Math.sin(7 * t);
+              d += (i ? "L" : "M") + (600 + r * Math.cos(t)).toFixed(1) + " " + (600 + r * Math.sin(t)).toFixed(1);
+            }
+            out += '<path d="' + d + 'Z" stroke="#171717" stroke-width="0.6" fill="none"/>';
+          }
+          ros.innerHTML = out;
+        }
+
+        /* reveal: groups hand the reveal to their children, which stagger in */
+        [".grid4", ".flow", ".tq-grid", ".wy-pair", ".dm-wall"].forEach(function (sel) {
+          document.querySelectorAll("#lower " + sel + ".rv").forEach(function (g) {
+            var kids = sel === ".dm-wall" ? g.querySelectorAll(".dm") : g.children;
+            if (!kids.length) return;
+            if (g.scrollWidth > g.clientWidth + 4) { /* swipe row on phones: reveal as one */
+              Array.prototype.forEach.call(kids, function (k) { k.classList.add("on"); });
+              return;
+            }
+            g.classList.remove("rv");
+            Array.prototype.forEach.call(kids, function (k) { k.classList.add("rv"); });
+          });
+        });
+        var io = new IntersectionObserver(function (es) {
+          var n = 0;
+          es.forEach(function (e) {
+            if (!e.isIntersecting) return;
+            var el = e.target, d = Math.min(n++, 6) * 85;
+            el.style.setProperty("--d", d + "ms");
+            el.classList.add("on");
+            el.classList.add("in");
+            io.unobserve(el);
+            setTimeout(function () { el.classList.remove("rv"); el.style.removeProperty("--d"); }, d + 1000);
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px -6% 0px" });
+        document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+
+        /* numbers count up once */
+        var still = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        var counts = document.querySelectorAll("[data-count]");
+        if (counts.length && !still) {
+          var fmt = function (v) { return Math.round(v).toLocaleString("en-US"); };
+          var run = function (el) {
+            var to = Number(el.getAttribute("data-count")), from = Number(el.getAttribute("data-from") || 0), t0 = null, dur = 1500;
+            el.textContent = fmt(from);
+            requestAnimationFrame(function step(t) {
+              if (t0 === null) t0 = t;
+              var k = Math.min(1, (t - t0) / dur), e = 1 - Math.pow(1 - k, 4);
+              el.textContent = fmt(from + (to - from) * e);
+              if (k < 1) requestAnimationFrame(step);
+            });
+          };
+          var cio = new IntersectionObserver(function (es) {
+            es.forEach(function (e) {
+              if (!e.isIntersecting) return;
+              cio.unobserve(e.target);
+              setTimeout(function () { run(e.target); }, 350);
+            });
+          }, { threshold: 0.6 });
+          counts.forEach(function (el) { cio.observe(el); });
+        }
+
+        /* hero screenshot leans toward the pointer */
+        var frame = document.querySelector("#hero .ex-frame"), heroEl = document.getElementById("hero");
+        if (frame && heroEl && !still && window.matchMedia("(hover: hover) and (min-width: 1000px)").matches) {
+          heroEl.addEventListener("pointermove", function (e) {
+            var r = heroEl.getBoundingClientRect();
+            var x = (e.clientX - r.left) / r.width - 0.5, y = (e.clientY - r.top) / r.height - 0.5;
+            frame.style.transform = "perspective(1200px) rotateY(" + (x * 5).toFixed(2) + "deg) rotateX(" + (-y * 4).toFixed(2) + "deg)";
+          });
+          heroEl.addEventListener("pointerleave", function () { frame.style.transform = ""; });
+        }
+
+        var hero = document.getElementById("hero"),
+            topbar = document.getElementById("topbar"),
+            mbar = document.getElementById("mobilebar");
+        if (hero && topbar && mbar) {
+          var hio = new IntersectionObserver(function (es) {
+            var out = !es[0].isIntersecting;
+            topbar.classList.toggle("show", out);
+            mbar.classList.toggle("show", out);
+            document.body.classList.toggle("mb-pad", out);
+          }, { threshold: 0.05 });
+          hio.observe(hero);
+        }
+
+        var prog = document.getElementById("progress");
+        if (prog) addEventListener("scroll", function () {
+          var h = document.documentElement;
+          prog.style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100 + "%";
+        }, { passive: true });
+      })();
+    </script>
+    <script>
+      /* Apply questionnaire: every Calendly link opens it; answers go to Calendly as name + a1..a3 */
+      (function () {
+        "use strict";
+        var CAL = "https://calendly.com/tnt-group/30-minute-meeting-clone";
+        var dlg = document.getElementById("apply");
+        if (!dlg || typeof dlg.showModal !== "function") return; // old browsers: links go straight to Calendly
+        var form = document.getElementById("ap-form");
+        var panes = form.querySelectorAll(".ap-pane");
+        var stepEl = document.getElementById("ap-step");
+        var kicker = document.getElementById("ap-kicker");
+        var bar = document.getElementById("ap-bar");
+        var back = document.getElementById("ap-back");
+        var foot = document.getElementById("ap-foot");
+        var nextLbl = document.getElementById("ap-next-lbl");
+        var calLink = document.getElementById("ap-cal");
+        var step = 1;
+
+        function show(n) {
+          step = n;
+          panes.forEach(function (p) { p.hidden = Number(p.getAttribute("data-step")) !== n; });
+          var done = n === 4;
+          stepEl.textContent = Math.min(n, 3);
+          kicker.style.visibility = done ? "hidden" : "visible";
+          bar.style.width = (done ? 100 : (n / 3) * 100) + "%";
+          back.hidden = n === 1 || done;
+          foot.hidden = done;
+          nextLbl.textContent = n === 3 ? "Pick a time" : "Next";
+          dlg.setAttribute("aria-labelledby", "ap-title-1");
+          var first = form.querySelector('.ap-pane[data-step="' + n + '"] input, .ap-pane[data-step="' + n + '"] a');
+          if (first) setTimeout(function () { first.focus(); }, 30);
+        }
+        function err(id, on, input) {
+          document.getElementById(id).hidden = !on;
+          if (input) input.setAttribute("aria-invalid", on ? "true" : "false");
+          return !on;
+        }
+        function linkedinUrl(v) {
+          v = (v || "").trim();
+          if (!/linkedin\.com\//i.test(v)) return "";
+          return /^https?:\/\//i.test(v) ? v : "https://" + v.replace(/^\/+/, "");
+        }
+        function picked(name) {
+          var r = form.querySelector('input[name="' + name + '"]:checked');
+          return r ? r.value : "";
+        }
+        function valid(n) {
+          if (n === 1) {
+            var name = form.elements.name, li = form.elements.linkedin;
+            var a = err("ap-name-err", name.value.trim().length < 2, name);
+            var b = err("ap-li-err", !linkedinUrl(li.value), li);
+            if (!a) name.focus(); else if (!b) li.focus();
+            return a && b;
+          }
+          if (n === 2) return err("ap-revenue-err", !picked("revenue"));
+          if (n === 3) return err("ap-start-err", !picked("start"));
+          return true;
+        }
+        function calendlyUrl() {
+          var q = new URLSearchParams();
+          q.set("name", form.elements.name.value.trim());
+          q.set("a1", linkedinUrl(form.elements.linkedin.value));
+          q.set("a2", picked("revenue"));
+          q.set("a3", picked("start"));
+          return CAL + "?" + q.toString();
+        }
+        function open(e) {
+          if (e) e.preventDefault();
+          show(1);
+          dlg.showModal();
+        }
+
+        if (location.hash === "#apply") { open(); }
+        document.addEventListener("click", function (e) {
+          var a = e.target.closest('a[href^="' + CAL + '"]');
+          if (!a || a.id === "ap-cal") return;
+          open(e);
+        });
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          if (!valid(step)) return;
+          if (step < 3) { show(step + 1); return; }
+          var url = calendlyUrl();
+          calLink.href = url;
+          var w = window.open(url, "_blank");
+          if (w) { try { w.opener = null; } catch (x) {} show(4); }
+          else { window.location.href = url; } // pop-up blocked: go there in this tab
+        });
+        // picking a revenue band moves on by itself
+        form.addEventListener("change", function (e) {
+          if (e.target.name === "revenue") { err("ap-revenue-err", false); setTimeout(function () { if (step === 2) show(3); }, 220); }
+          if (e.target.name === "start") err("ap-start-err", false);
+        });
+        back.addEventListener("click", function () { show(Math.max(1, step - 1)); });
+        document.getElementById("ap-close").addEventListener("click", function () { dlg.close(); });
+        dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); }); // click outside
+      })();
+    </script>
+    <script>
+      /* DM screenshots: click to enlarge */
+      (function () {
+        var d = document.getElementById("dm-view"), im = document.getElementById("dm-view-img");
+        if (!d || typeof d.showModal !== "function") return;
+        document.addEventListener("click", function (e) {
+          var shot = e.target.closest(".dm-shot");
+          var img = shot && shot.querySelector("img");
+          if (!img) return;
+          im.src = img.currentSrc || img.src; im.alt = img.alt || "";
+          d.showModal();
+        });
+        d.addEventListener("click", function (e) { if (e.target === d || e.target.closest(".dm-view-x")) d.close(); });
+      })();
+    </script>
+    <script>
+      /* DM wall: place screenshots into balanced columns (3 on desktop, 2 below 1000px) */
+      (function () {
+        var wall = document.querySelector(".dm-wall");
+        if (!wall) return;
+        var figs = Array.prototype.slice.call(wall.querySelectorAll(".dm"));
+        var mq = window.matchMedia("(min-width: 1000px)");
+        var current = 0;
+        function lay() {
+          var n = mq.matches ? 3 : 2;
+          if (n === current) return;
+          current = n;
+          var cols = [];
+          for (var i = 0; i < n; i++) { var c = document.createElement("div"); c.className = "dm-col"; cols.push(c); }
+          figs.slice().sort(function (a, b) { return Number(a.dataset["o" + n]) - Number(b.dataset["o" + n]); })
+              .forEach(function (f) { cols[Number(f.dataset["c" + n])].appendChild(f); });
+          while (wall.firstChild) wall.removeChild(wall.firstChild);
+          cols.forEach(function (c) { wall.appendChild(c); });
+          wall.style.setProperty("--n", n);
+          wall.classList.add("is-cols");
+        }
+        lay();
+        if (mq.addEventListener) mq.addEventListener("change", lay); else window.addEventListener("resize", lay);
+      })();
+    </script>
+    
+      <script>
+      document.querySelectorAll('.wg-tog button').forEach(function (b) {
+        b.addEventListener('click', function () {
+          var wg = b.closest('.wg'); wg.setAttribute('data-show', b.getAttribute('data-plat'));
+          wg.querySelectorAll('.wg-tog button').forEach(function (o) { o.setAttribute('aria-pressed', o === b ? 'true' : 'false'); });
+        });
+      });
+    </script>
+    <script>
+      /* P.S.: keep the handwritten line on one row, shrinking it only if the screen is too narrow */
+      (function () {
+        var ps = document.querySelector("#lower .close p.cl-ps");
+        if (!ps) return;
+        function fit() {
+          ps.style.fontSize = "";
+          if (innerWidth < 600) return; /* phones: bigger text over two lines (CSS) */
+          var box = ps.parentElement.clientWidth, size = parseFloat(getComputedStyle(ps).fontSize);
+          ps.style.display = "inline-block";
+          while (ps.scrollWidth > box && size > 10) { size -= 0.5; ps.style.fontSize = size + "px"; }
+          ps.style.display = "";
+        }
+        fit();
+        if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
+        addEventListener("resize", fit);
+      })();
+    </script>
+  </body>
+</html>
