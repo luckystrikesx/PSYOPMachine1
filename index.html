@@ -1339,6 +1339,43 @@
 #lower #faq .faq-i summary{padding:20px 0!important}
 #lower #faq .faq-i p{padding:0 0 22px!important}
 @media(max-width:720px){#lower #testimonial .tq-card,#lower #testimonial .tq-card:hover{box-shadow:0 1px 2px rgba(23,23,23,.04),0 10px 24px -18px rgba(23,23,23,.25)!important;transform:none!important}}
+
+/* ===== Dec 14: personal 48h booking window as a slim urgent bar (top of page) + in the sticky top bar ===== */
+.cd[hidden]{display:none!important}
+.cd b.cd-t{font-family:'IBM Plex Mono',monospace;font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap;padding:1px 6px;border-radius:4px}
+.cd-dot{flex:none;display:inline-block;width:8px;height:8px;border-radius:50%;background:#FF7A1A;animation:cd-pulse 1.8s ease-out infinite}
+@keyframes cd-pulse{0%{box-shadow:0 0 0 0 rgba(255,122,26,.65)}80%,100%{box-shadow:0 0 0 8px rgba(255,122,26,0)}}
+@media(prefers-reduced-motion:reduce){.cd-dot{animation:none}}
+.cd--bar{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;gap:12px;min-height:40px;padding:8px 16px;background:#171717;color:#E9E6DF;font-family:'Schibsted Grotesk',sans-serif;font-size:14px;font-weight:500;line-height:1.3;text-align:center;text-decoration:none;border-bottom:2px solid #FF7A1A}
+.cd--bar .cd-free{color:#FF7A1A;font-weight:800;letter-spacing:.04em}
+.cd--bar .cd-end{display:inline-flex;align-items:center;gap:8px;white-space:nowrap;color:#fff;font-weight:600}
+.cd--bar b.cd-t{background:#FF7A1A;color:#171717}
+.cd--bar .cd-arw{transition:transform .18s ease}
+.cd--bar:hover .cd-msg{text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(255,255,255,.35)}
+.cd--bar:hover .cd-arw{transform:translateX(3px)}
+.cd--bar:focus-visible{outline:2px solid #FF7A1A;outline-offset:-4px}
+body:has(.cd--bar:not([hidden])) #hero{min-height:calc(100vh - 40px);min-height:calc(100svh - 40px)}
+#topbar .cd--top{display:inline-flex;align-items:center;gap:8px;font-family:'Schibsted Grotesk',sans-serif;font-size:13.5px;font-weight:500;color:#57534C;white-space:nowrap}
+#topbar .cd--top b.cd-t{background:#FCE3CF;color:#171717}
+@media(max-width:720px){
+  .cd--bar{font-size:13px;gap:8px;padding:7px 12px}
+  #topbar .bar-right .btn{display:none!important}
+  #topbar .wrap{justify-content:center!important}
+}
+
+/* closing section: the same personal window as a card above the final button */
+#lower .close .cd--card{display:block;max-width:440px;margin:clamp(28px,3vw,40px) 0 22px;padding:18px 22px 20px;border:1px solid rgba(255,255,255,.18);border-left:3px solid #FF7A1A;border-radius:8px;background:rgba(255,255,255,.04)}
+#lower .close .cd--card[hidden]{display:none!important}
+#lower .close .cd--card p.cdc-k{display:flex;align-items:center;gap:9px;margin:0 0 8px!important;max-width:none!important;font-family:'IBM Plex Mono',monospace;font-size:.72rem!important;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#FF7A1A!important}
+#lower .close .cd--card b.cd-t{display:block;padding:0;background:none;font-size:clamp(2.2rem,4vw,3rem);line-height:1;letter-spacing:.02em;color:#fff}
+#lower .close .cd--card p.cdc-p{margin:10px 0 0!important;max-width:none!important;font-size:.95rem!important;line-height:1.5;color:#BDBDBD!important}
+#lower .close .cd--card:not([hidden]) + .cl-go{margin-top:0!important}
+@media(max-width:720px){.cd--bar{font-size:13px;gap:8px;padding:8px 12px}}
+
+#topbar .cd--top .cd-free{color:#FF7A1A;font-weight:800;letter-spacing:.04em}
+#topbar .cd--top .cd-lbl{color:#2B2A27}
+@media(max-width:1199px){#topbar .cd--top .cd-wide{display:none}}
+@media(min-width:721px) and (max-width:899px){#topbar .cd--top .cd-lbl .dk{display:none}}
 </style>
   <noscript><style>.rv,#lower .rv,#lower .close h2.cl-h .cl-l{opacity:1!important;transform:none!important}#lower .tq-hl{background-size:100% 100%!important}#lower .g7-card .g7-list li::before{transform:none!important}</style></noscript>
   </head>
@@ -1353,11 +1390,14 @@
       </symbol>
     </svg>
 
+    <a class="cd cd--bar" data-cta="countdown-bar" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer" hidden><span class="cd-dot" aria-hidden="true"></span><span class="cd-msg"><span class="dk">Apply for </span><b class="cd-free">FREE</b> 1:1 <span class="dk">LinkedIn </span>consultations<span class="dk"> &middot; selected founders only</span></span><span class="cd-end"><span class="dk">Closes in</span> <b class="cd-t">48:00:00</b><span class="cd-arw" aria-hidden="true">&rarr;</span></span></a>
+
     <header id="topbar" aria-label="Site bar">
       <div class="wrap">
         <a class="bar-brand" href="#hero">TNT GROUP</a>
         <div class="bar-right">
-          <a class="btn btn--primary" data-cta="topbar-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="dk">Apply NOW</span><span class="mb">Apply Here</span></a>
+          <span class="cd cd--top" hidden><span class="cd-dot" aria-hidden="true"></span><span class="cd-lbl"><span class="dk">Apply for </span><b class="cd-free">FREE</b> 1:1 <span class="dk">LinkedIn </span>consultations<span class="cd-wide"> &middot; selected founders only</span><span class="dk"> &middot; closes in</span></span><b class="cd-t">48:00:00</b></span>
+          <a class="btn btn--primary" data-cta="topbar-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply for a free 1:1 call</a>
         </div>
       </div>
     </header>
@@ -1381,7 +1421,7 @@
           </figure>
 
           <div class="cta-row">
-            <a class="btn btn--primary" data-cta="hero-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="lbl">Apply here</span><svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--primary" data-cta="hero-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="lbl">Apply for a free 1:1 call</span><svg class="arw" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
           </div>
           <p class="g-note g-note--hero"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p>
           <p class="promise"><span class="promise-box"><span class="pt"><span class="pb">Not 100% satisfied in the first 30 days?</span> <span class="pb">You pay $0.</span></span></span></p>
@@ -1431,7 +1471,7 @@
               <button type="button" class="dm-shot" aria-label="View screenshot full size"><img src="img/dm-11.webp" width="760" height="1033" alt="Client message with X analytics for the first 2 weeks of posting: 110.7K impressions, 7K engagements, 1.3K profile visits" loading="lazy" decoding="async"></button>
             </figure>
           </div>
-          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-dms" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply here<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div>
+          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-dms" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply for a free 1:1 call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div>
         </div>
       </section>
 
@@ -1554,7 +1594,7 @@
               </div>
             </div>
           </div>
-          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-playbook" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply here<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div>
+          <div class="sec-cta rv"><a class="btn btn--g7" data-cta="after-playbook" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply for a free 1:1 call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div>
         </div>
       </section>
 
@@ -1584,7 +1624,7 @@
             <div class="label rv"><b>05</b> / The 30-Day Pay-Nothing Guarantee</div>
             <h2 class="g7-h rv">Not 100% satisfied in <span class="g7-o">the first 30&nbsp;days?</span> <span class="g7-n">You pay nothing.</span></h2>
             <p class="g7-p rv">This is our 30-Day Pay-Nothing Guarantee. In your first 30 days we build the whole system and put the finished work in your hands. Not 100% satisfied? Walk away and you don&rsquo;t pay a cent.</p>
-            <div class="g7-cta rv"><a class="btn btn--g7" data-cta="guarantee" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer"><span class="dk">Apply NOW</span><span class="mb">Apply Here</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
+            <div class="g7-cta rv"><a class="btn btn--g7" data-cta="guarantee" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply for a free 1:1 call<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
           </div>
           <aside class="g7-card rv" aria-label="What you get in your first 30 days">
             <div class="g7-card-h"><span>Month one</span><span><b>Days 1</b> to 30</span></div>
@@ -1704,7 +1744,7 @@
               <div class="label rv"><b>08</b> / Get started</div>
               <h2 class="cl-h rv"><span class="cl-l">The best time to start was 4&nbsp;years ago.</span> <span class="cl-l">The second best time is&nbsp;now.</span></h2>
               <div class="cl-act">
-              <div class="rv"><a class="btn btn--g7 cl-go" data-cta="close-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Start your application<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div></div>
+              <div class="rv"><div class="cd cd--card" hidden><p class="cdc-k"><span class="cd-dot" aria-hidden="true"></span>Your free consultation window</p><b class="cd-t">48:00:00</b><p class="cdc-p">We&rsquo;re taking on a small cohort of new clients. Selected founders get a free live 1:1 LinkedIn content strategy consultation. Apply before your window closes.</p></div><a class="btn btn--g7 cl-go" data-cta="close-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Start your application<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a><p class="g-note"><b>30-Day Pay-Nothing Guarantee.</b> Not 100% satisfied? You pay $0.</p></div></div>
             </div>
             <div class="cl-seal rv">
             <svg class="seal" viewBox="0 0 400 400" role="img" aria-label="Seal">
@@ -1732,7 +1772,7 @@
 
         <section class="ap-pane" data-step="1">
           <h2 class="ap-h" id="ap-title-1">Let&rsquo;s see if we&rsquo;re a fit.</h2>
-          <p class="ap-lede">Three quick questions, then you pick a time for your call.</p>
+          <p class="ap-lede">We&rsquo;re taking on a small cohort of new clients. Three quick questions, then you pick a time for your call.</p>
           <div class="ap-field">
             <label for="ap-name">Full name</label>
             <input id="ap-name" name="name" type="text" autocomplete="name" placeholder="Jane Smith" required>
@@ -1790,7 +1830,7 @@
     
 
     <div id="mobilebar" aria-label="Quick actions">
-      <a class="btn btn--primary" data-cta="sticky-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply Here</a>
+      <a class="btn btn--primary" data-cta="sticky-call" href="https://calendly.com/tnt-group/30-minute-meeting-clone" target="_blank" rel="noopener noreferrer">Apply for a free 1:1 call</a>
     </div>
 
     <script>
@@ -2059,6 +2099,32 @@
         fit();
         if (document.fonts && document.fonts.ready) document.fonts.ready.then(fit);
         addEventListener("resize", fit);
+      })();
+    </script>
+
+    <script>
+      /* Personal 48h booking window: starts on the first visit, keeps counting on later visits, then disappears. Never restarts. */
+      (function () {
+        var KEY = "tnt_window_start", LEN = 48 * 3600 * 1000;
+        var els = document.querySelectorAll(".cd");
+        if (!els.length) return;
+        var start;
+        try {
+          start = Number(localStorage.getItem(KEY));
+          if (!start) { start = Date.now(); localStorage.setItem(KEY, String(start)); }
+          if (Number(localStorage.getItem(KEY)) !== start) return; /* storage not kept: show nothing rather than a timer that restarts */
+        } catch (e) { return; }
+        var end = start + LEN;
+        function pad(n) { return (n < 10 ? "0" : "") + n; }
+        function tick() {
+          var left = end - Date.now();
+          if (left <= 0) { els.forEach(function (el) { el.hidden = true; }); clearInterval(timer); return; }
+          var t = Math.floor(left / 1000), h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), sec = t % 60;
+          var txt = pad(h) + ":" + pad(m) + ":" + pad(sec);
+          els.forEach(function (el) { el.querySelector(".cd-t").textContent = txt; el.hidden = false; });
+        }
+        var timer = setInterval(tick, 1000);
+        tick();
       })();
     </script>
   </body>
